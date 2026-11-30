@@ -1,0 +1,1324 @@
+==================== 2026-11-29T18:39:51.619477Z | 01a2289b-3b32-7121-832c-3a938c50d0c7 ====================
+18:39:51.622475 [info ]: dbt 2.0.9
+18:39:51.624842 [info ]: Started loading project
+18:39:51.638744 [info ]: Loading profiles.yml
+18:39:51.640987 [info ]: Finished loading project [  0.02s]
+18:39:51.642458 [error]: [IoError (dbt1001)]: Profile 'chinook' not found in profiles.yml
+  --> dbt_project.yml:6:10
+18:39:52.137394 [info ]: 
+==================== Execution Summary =====================
+Finished 'debug' with 1 error [517ms]
+[0m19:41:55.533149 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107033170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107051b20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1070517f0>]}
+
+
+============================== 19:41:55.537313 | 32d7d083-e458-4638-b87a-399e105fa296 ==============================
+[0m19:41:55.537313 [info ] [MainThread]: Running with dbt=1.12.7
+[0m19:41:55.537726 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'target_path': 'None', 'version_check': 'True', 'hints_enabled': 'True', 'maximum_seed_size_mib': '1', 'partial_parse': 'True', 'printer_width': '80', 'empty': 'None', 'cache_selected_only': 'False', 'log_path': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/logs', 'use_colors': 'True', 'log_format': 'default', 'log_cache_events': 'False', 'no_print': 'None', 'write_json': 'True', 'fail_fast': 'False', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'invocation_command': 'dbt debug --profiles-dir .', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'debug': 'False'}
+[0m19:41:55.552674 [info ] [MainThread]: dbt version: 1.12.7
+[0m19:41:55.553048 [info ] [MainThread]: python version: 3.12.16
+[0m19:41:55.553214 [info ] [MainThread]: python path: /opt/anaconda3/envs/dbt312/bin/python3.12
+[0m19:41:55.553357 [info ] [MainThread]: os info: macOS-26.7-arm64-arm-64bit
+[0m19:41:55.555968 [info ] [MainThread]: Using profiles dir at .
+[0m19:41:55.556250 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m19:41:55.556416 [info ] [MainThread]: Using dbt_project.yml file at /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/dbt_project.yml
+[0m19:41:55.629844 [info ] [MainThread]: Configuration:
+[0m19:41:55.630230 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m19:41:55.630410 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m19:41:55.630558 [info ] [MainThread]: Required dependencies:
+[0m19:41:55.630820 [debug] [MainThread]: Executing "git --help"
+[0m19:41:55.659153 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:41:55.659939 [debug] [MainThread]: STDERR: "b''"
+[0m19:41:55.660212 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:41:55.660416 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m19:41:55.660588 [info ] [MainThread]: [31m1 check failed:[0m
+[0m19:41:55.660728 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  
+  dbt encountered an error while trying to read your profiles.yml file.
+  
+  The profiles.yml file at ./profiles.yml is empty
+  
+
+
+[0m19:41:56.215744 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.70981586, "process_in_blocks": "0", "process_kernel_time": 0.215687, "process_mem_max_rss": "125239296", "process_out_blocks": "0", "process_user_time": 1.033319}
+[0m19:41:56.216391 [debug] [MainThread]: Command `dbt debug` failed at 19:41:56.216295 after 0.71 seconds
+[0m19:41:56.216794 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106457e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1061bf050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1060415e0>]}
+[0m19:41:56.217115 [debug] [MainThread]: Flushing usage events
+[0m19:41:57.083050 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:43:21.340004 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1075e8bf0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1085caba0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1085ca930>]}
+
+
+============================== 19:43:21.344037 | 097d2823-5121-4437-891a-a73145630c16 ==============================
+[0m19:43:21.344037 [info ] [MainThread]: Running with dbt=1.12.7
+[0m19:43:21.344466 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'indirect_selection': 'eager', 'partial_parse': 'True', 'warn_error': 'None', 'log_cache_events': 'False', 'maximum_seed_size_mib': '1', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'static_parser': 'True', 'empty': 'None', 'profiles_dir': '.', 'log_format': 'default', 'no_print': 'None', 'introspect': 'True', 'quiet': 'False', 'use_experimental_parser': 'False', 'write_json': 'True', 'invocation_command': 'dbt debug --profiles-dir .', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_colors': 'True', 'hints_enabled': 'True', 'log_path': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/logs'}
+[0m19:43:21.356610 [info ] [MainThread]: dbt version: 1.12.7
+[0m19:43:21.356998 [info ] [MainThread]: python version: 3.12.16
+[0m19:43:21.357169 [info ] [MainThread]: python path: /opt/anaconda3/envs/dbt312/bin/python3.12
+[0m19:43:21.357326 [info ] [MainThread]: os info: macOS-26.7-arm64-arm-64bit
+[0m19:43:21.460242 [info ] [MainThread]: Using profiles dir at .
+[0m19:43:21.460541 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m19:43:21.460704 [info ] [MainThread]: Using dbt_project.yml file at /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/dbt_project.yml
+[0m19:43:21.462078 [info ] [MainThread]: adapter type: duckdb
+[0m19:43:21.462324 [info ] [MainThread]: adapter version: 1.11.1
+[0m19:43:21.521783 [info ] [MainThread]: Configuration:
+[0m19:43:21.522102 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m19:43:21.522268 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m19:43:21.522409 [info ] [MainThread]: Required dependencies:
+[0m19:43:21.522676 [debug] [MainThread]: Executing "git --help"
+[0m19:43:21.548656 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:43:21.549402 [debug] [MainThread]: STDERR: "b''"
+[0m19:43:21.549640 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:43:21.549861 [info ] [MainThread]: Connection:
+[0m19:43:21.550065 [info ] [MainThread]:   database: chinook
+[0m19:43:21.550203 [info ] [MainThread]:   schema: main
+[0m19:43:21.550332 [info ] [MainThread]:   path: chinook.duckdb
+[0m19:43:21.550467 [info ] [MainThread]:   config_options: None
+[0m19:43:21.550753 [info ] [MainThread]:   extensions: None
+[0m19:43:21.550970 [info ] [MainThread]:   settings: {}
+[0m19:43:21.551127 [info ] [MainThread]:   external_root: .
+[0m19:43:21.551272 [info ] [MainThread]:   use_credential_provider: None
+[0m19:43:21.551415 [info ] [MainThread]:   attach: None
+[0m19:43:21.551543 [info ] [MainThread]:   filesystems: None
+[0m19:43:21.551663 [info ] [MainThread]:   remote: None
+[0m19:43:21.551792 [info ] [MainThread]:   plugins: None
+[0m19:43:21.551916 [info ] [MainThread]:   disable_transactions: False
+[0m19:43:21.552335 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m19:43:21.930793 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m19:43:21.962901 [debug] [MainThread]: Using duckdb connection "debug"
+[0m19:43:21.963202 [debug] [MainThread]: On debug: select 1 as id
+[0m19:43:21.963372 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:43:22.053560 [debug] [MainThread]: SQL status: OK in 0.090 seconds
+[0m19:43:22.054297 [debug] [MainThread]: On debug: Close
+[0m19:43:22.054820 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m19:43:22.055023 [info ] [MainThread]: [32mAll checks passed![0m
+[0m19:43:22.057623 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.7806567, "process_in_blocks": "0", "process_kernel_time": 0.292291, "process_mem_max_rss": "158187520", "process_out_blocks": "0", "process_user_time": 1.209867}
+[0m19:43:22.057996 [debug] [MainThread]: Command `dbt debug` succeeded at 19:43:22.057924 after 0.78 seconds
+[0m19:43:22.058208 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m19:43:22.058431 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1075e8bf0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1085334a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107139760>]}
+[0m19:43:22.058695 [debug] [MainThread]: Flushing usage events
+[0m19:43:22.900699 [debug] [MainThread]: An error was encountered while trying to flush usage events
+==================== 2026-11-29T18:45:19.173246Z | 01a228a0-3ac4-7900-a2d1-56bf88f55f05 ====================
+18:45:22.660201 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [3.5s]
+[0m19:47:13.950927 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110044fe0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113e40920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113e40680>]}
+
+
+============================== 19:47:13.955383 | 3b88ab62-d259-4ae2-8bbd-430b3ed687b0 ==============================
+[0m19:47:13.955383 [info ] [MainThread]: Running with dbt=1.12.7
+[0m19:47:13.955816 [debug] [MainThread]: running dbt with arguments {'use_colors': 'True', 'introspect': 'True', 'target_path': 'None', 'printer_width': '80', 'log_format': 'default', 'empty': 'False', 'no_print': 'None', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'debug': 'False', 'version_check': 'True', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'log_path': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/logs', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'warn_error': 'None', 'hints_enabled': 'True', 'profiles_dir': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI', 'maximum_seed_size_mib': '1', 'invocation_command': 'dbt run', 'quiet': 'False', 'cache_selected_only': 'False'}
+[0m19:47:14.139297 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3b88ab62-d259-4ae2-8bbd-430b3ed687b0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1142b5f70>]}
+[0m19:47:14.173845 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3b88ab62-d259-4ae2-8bbd-430b3ed687b0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1141ac680>]}
+[0m19:47:14.175712 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m19:47:14.256286 [debug] [MainThread]: checksum: 105a88e1ec7c51635f62ba6f922377930225f2ee01034ef12ccccfa2b285c480, vars: {}, profile: chinook, target: dev, version: 1.12.7
+[0m19:47:14.256902 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m19:47:14.257144 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '3b88ab62-d259-4ae2-8bbd-430b3ed687b0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11431acf0>]}
+[0m19:47:15.187605 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3b88ab62-d259-4ae2-8bbd-430b3ed687b0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1153b19d0>]}
+[0m19:47:15.254103 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/manifest.json
+[0m19:47:15.257224 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/semantic_manifest.json
+[0m19:47:15.271608 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/osi_document.json
+[0m19:47:15.279947 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3b88ab62-d259-4ae2-8bbd-430b3ed687b0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115600920>]}
+[0m19:47:15.280256 [info ] [MainThread]: Found 3 models, 5 data tests, 5 sources, 512 macros
+[0m19:47:15.280455 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3b88ab62-d259-4ae2-8bbd-430b3ed687b0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1153fab10>]}
+[0m19:47:15.281599 [info ] [MainThread]: 
+[0m19:47:15.281804 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m19:47:15.282034 [info ] [MainThread]: 
+[0m19:47:15.282407 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m19:47:15.285193 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_chinook'
+[0m19:47:15.325588 [debug] [ThreadPool]: Using duckdb connection "list_chinook"
+[0m19:47:15.325876 [debug] [ThreadPool]: On list_chinook: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "list_chinook"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"chinook"'
+    
+  
+  
+[0m19:47:15.326048 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:47:15.415234 [debug] [ThreadPool]: SQL status: OK in 0.089 seconds
+[0m19:47:15.416463 [debug] [ThreadPool]: On list_chinook: Close
+[0m19:47:15.417017 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_chinook, now create_chinook_main)
+[0m19:47:15.417309 [debug] [ThreadPool]: Creating schema "database: "chinook"
+schema: "main"
+"
+[0m19:47:15.422142 [debug] [ThreadPool]: Using duckdb connection "create_chinook_main"
+[0m19:47:15.422341 [debug] [ThreadPool]: On create_chinook_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "create_chinook_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='chinook'
+        and type != 'duckdb'
+    
+  
+[0m19:47:15.422494 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m19:47:15.423920 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m19:47:15.424802 [debug] [ThreadPool]: Using duckdb connection "create_chinook_main"
+[0m19:47:15.425002 [debug] [ThreadPool]: On create_chinook_main: BEGIN
+[0m19:47:15.425641 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m19:47:15.425842 [debug] [ThreadPool]: Using duckdb connection "create_chinook_main"
+[0m19:47:15.426014 [debug] [ThreadPool]: On create_chinook_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "create_chinook_main"} */
+
+    
+    
+        create schema if not exists "chinook"."main"
+    
+[0m19:47:15.426698 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m19:47:15.427209 [debug] [ThreadPool]: On create_chinook_main: COMMIT
+[0m19:47:15.427402 [debug] [ThreadPool]: Using duckdb connection "create_chinook_main"
+[0m19:47:15.427546 [debug] [ThreadPool]: On create_chinook_main: COMMIT
+[0m19:47:15.427796 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m19:47:15.427948 [debug] [ThreadPool]: On create_chinook_main: Close
+[0m19:47:15.428707 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_chinook_main, now list_chinook_main)
+[0m19:47:15.431618 [debug] [ThreadPool]: Using duckdb connection "list_chinook_main"
+[0m19:47:15.431802 [debug] [ThreadPool]: On list_chinook_main: BEGIN
+[0m19:47:15.431942 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m19:47:15.432257 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m19:47:15.432398 [debug] [ThreadPool]: Using duckdb connection "list_chinook_main"
+[0m19:47:15.432538 [debug] [ThreadPool]: On list_chinook_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "list_chinook_main"} */
+select
+      'chinook' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'chinook'
+  
+[0m19:47:15.435263 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m19:47:15.435887 [debug] [ThreadPool]: On list_chinook_main: ROLLBACK
+[0m19:47:15.436153 [debug] [ThreadPool]: On list_chinook_main: Close
+[0m19:47:15.436490 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3b88ab62-d259-4ae2-8bbd-430b3ed687b0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1155aa330>]}
+[0m19:47:15.436812 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:47:15.436965 [debug] [MainThread]: On master: BEGIN
+[0m19:47:15.437205 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:47:15.437570 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:47:15.437775 [debug] [MainThread]: On master: COMMIT
+[0m19:47:15.437938 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:47:15.438080 [debug] [MainThread]: On master: COMMIT
+[0m19:47:15.438398 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:47:15.438567 [debug] [MainThread]: On master: Close
+[0m19:47:15.440505 [debug] [Thread-1 (]: Began running node model.chinook.stg_invoice
+[0m19:47:15.440800 [info ] [Thread-1 (]: 1 of 3 START sql table model main.stg_invoice .................................. [RUN]
+[0m19:47:15.441248 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_chinook_main, now model.chinook.stg_invoice)
+[0m19:47:15.441444 [debug] [Thread-1 (]: Began compiling node model.chinook.stg_invoice
+[0m19:47:15.445073 [debug] [Thread-1 (]: Writing injected SQL for node "model.chinook.stg_invoice"
+[0m19:47:15.445811 [debug] [Thread-1 (]: Began executing node model.chinook.stg_invoice
+[0m19:47:15.446350 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:47:15.446536 [debug] [Thread-1 (]: On model.chinook.stg_invoice: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice"} */
+select database_name, type from duckdb_databases()
+[0m19:47:15.446701 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:47:15.447286 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:47:15.448105 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:47:15.448297 [debug] [Thread-1 (]: On model.chinook.stg_invoice: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('chinook')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m19:47:15.452925 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m19:47:15.533902 [debug] [Thread-1 (]: Writing runtime sql for node "model.chinook.stg_invoice"
+[0m19:47:15.534939 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:47:15.535154 [debug] [Thread-1 (]: On model.chinook.stg_invoice: BEGIN
+[0m19:47:15.535557 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:47:15.535731 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:47:15.535908 [debug] [Thread-1 (]: On model.chinook.stg_invoice: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice"} */
+
+    
+
+    create  table
+      "chinook"."main"."stg_invoice__dbt_tmp"
+  
+    
+    as (
+      -- Passo 1: leggo la tabella grezza delle fatture
+-- Passo 2: rinomino le colonne e tengo solo quelle utili all'analisi
+select
+    InvoiceId   as invoice_id,
+    CustomerId  as customer_id,
+    InvoiceDate as invoice_date,
+    Total       as total
+from read_csv_auto('data/chinook_Invoice.csv')
+    );
+    
+  
+[0m19:47:15.542073 [debug] [Thread-1 (]: DuckDB adapter: duckdb error: IO Error: No files found that match the pattern "data/chinook_Invoice.csv"
+
+LINE 17: from read_csv_auto('data/chinook_Invoice.csv')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m19:47:15.542342 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice"} */
+
+    
+
+    create  table
+      "chinook"."main"."stg_invoice__dbt_tmp"
+  
+    
+    as (
+      -- Passo 1: leggo la tabella grezza delle fatture
+-- Passo 2: rinomino le colonne e tengo solo quelle utili all'analisi
+select
+    InvoiceId   as invoice_id,
+    CustomerId  as customer_id,
+    InvoiceDate as invoice_date,
+    Total       as total
+from read_csv_auto('data/chinook_Invoice.csv')
+    );
+    
+  
+[0m19:47:15.542542 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m19:47:15.542719 [debug] [Thread-1 (]: On model.chinook.stg_invoice: ROLLBACK
+[0m19:47:15.543244 [debug] [Thread-1 (]: On model.chinook.stg_invoice: Close
+[0m19:47:15.548658 [debug] [Thread-1 (]: Runtime Error in model stg_invoice (models/staging/stg_invoice.sql)
+  IO Error: No files found that match the pattern "data/chinook_Invoice.csv"
+  
+  LINE 17: from read_csv_auto('data/chinook_Invoice.csv')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m19:47:15.549919 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3b88ab62-d259-4ae2-8bbd-430b3ed687b0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1161eff50>]}
+[0m19:47:15.550316 [error] [Thread-1 (]: 1 of 3 ERROR creating sql table model main.stg_invoice ......................... [[31mERROR[0m in 0.11s]
+[0m19:47:15.550645 [debug] [Thread-1 (]: Finished running node model.chinook.stg_invoice
+[0m19:47:15.550859 [debug] [Thread-1 (]: Began running node model.chinook.stg_invoice_line
+[0m19:47:15.551130 [debug] [Thread-4 (]: Marking all children of 'model.chinook.stg_invoice' to be skipped because of status 'error'.  Reason: Runtime Error in model stg_invoice (models/staging/stg_invoice.sql)
+  IO Error: No files found that match the pattern "data/chinook_Invoice.csv"
+  
+  LINE 17: from read_csv_auto('data/chinook_Invoice.csv')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^.
+[0m19:47:15.551410 [info ] [Thread-1 (]: 2 of 3 START sql table model main.stg_invoice_line ............................. [RUN]
+[0m19:47:15.552117 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.chinook.stg_invoice, now model.chinook.stg_invoice_line)
+[0m19:47:15.552318 [debug] [Thread-1 (]: Began compiling node model.chinook.stg_invoice_line
+[0m19:47:15.553497 [debug] [Thread-1 (]: Writing injected SQL for node "model.chinook.stg_invoice_line"
+[0m19:47:15.553883 [debug] [Thread-1 (]: Began executing node model.chinook.stg_invoice_line
+[0m19:47:15.555763 [debug] [Thread-1 (]: Writing runtime sql for node "model.chinook.stg_invoice_line"
+[0m19:47:15.556141 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice_line"
+[0m19:47:15.556312 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: BEGIN
+[0m19:47:15.556480 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:47:15.556896 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:47:15.557062 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice_line"
+[0m19:47:15.557246 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice_line"} */
+
+    
+
+    create  table
+      "chinook"."main"."stg_invoice_line__dbt_tmp"
+  
+    
+    as (
+      -- Passo 1: leggo la tabella grezza dichiarata in sources.yml
+-- Passo 2: rinomino le colonne con nomi chiari e uniformi
+-- Passo 3: calcolo l'importo della riga (prezzo x quantità)
+select
+    InvoiceLineId as invoice_line_id,   -- chiave primaria
+    InvoiceId     as invoice_id,        -- chiave esterna verso la fattura
+    TrackId       as track_id,          -- chiave esterna verso il brano
+    UnitPrice     as unit_price,
+    Quantity      as quantity,
+    UnitPrice * Quantity as line_amount
+from read_csv_auto('data/chinook_InvoiceLine.csv')
+    );
+    
+  
+[0m19:47:15.558010 [debug] [Thread-1 (]: DuckDB adapter: duckdb error: IO Error: No files found that match the pattern "data/chinook_InvoiceLine.csv"
+
+LINE 20: from read_csv_auto('data/chinook_InvoiceLine.csv')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m19:47:15.558215 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice_line"} */
+
+    
+
+    create  table
+      "chinook"."main"."stg_invoice_line__dbt_tmp"
+  
+    
+    as (
+      -- Passo 1: leggo la tabella grezza dichiarata in sources.yml
+-- Passo 2: rinomino le colonne con nomi chiari e uniformi
+-- Passo 3: calcolo l'importo della riga (prezzo x quantità)
+select
+    InvoiceLineId as invoice_line_id,   -- chiave primaria
+    InvoiceId     as invoice_id,        -- chiave esterna verso la fattura
+    TrackId       as track_id,          -- chiave esterna verso il brano
+    UnitPrice     as unit_price,
+    Quantity      as quantity,
+    UnitPrice * Quantity as line_amount
+from read_csv_auto('data/chinook_InvoiceLine.csv')
+    );
+    
+  
+[0m19:47:15.558398 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m19:47:15.558554 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: ROLLBACK
+[0m19:47:15.558932 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: Close
+[0m19:47:15.560570 [debug] [Thread-1 (]: Runtime Error in model stg_invoice_line (models/staging/stg_invoice_line.sql)
+  IO Error: No files found that match the pattern "data/chinook_InvoiceLine.csv"
+  
+  LINE 20: from read_csv_auto('data/chinook_InvoiceLine.csv')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m19:47:15.560838 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3b88ab62-d259-4ae2-8bbd-430b3ed687b0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115576de0>]}
+[0m19:47:15.561187 [error] [Thread-1 (]: 2 of 3 ERROR creating sql table model main.stg_invoice_line .................... [[31mERROR[0m in 0.01s]
+[0m19:47:15.561607 [debug] [Thread-1 (]: Finished running node model.chinook.stg_invoice_line
+[0m19:47:15.562219 [debug] [Thread-4 (]: Marking all children of 'model.chinook.stg_invoice_line' to be skipped because of status 'error'.  Reason: Runtime Error in model stg_invoice_line (models/staging/stg_invoice_line.sql)
+  IO Error: No files found that match the pattern "data/chinook_InvoiceLine.csv"
+  
+  LINE 20: from read_csv_auto('data/chinook_InvoiceLine.csv')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^.
+[0m19:47:15.563240 [debug] [Thread-1 (]: Began running node model.chinook.fct_sales
+[0m19:47:15.563686 [info ] [Thread-1 (]: 3 of 3 SKIP relation main.fct_sales ............................................ [[33mSKIP[0m]
+[0m19:47:15.564109 [debug] [Thread-1 (]: Finished running node model.chinook.fct_sales
+[0m19:47:15.564941 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:47:15.565160 [debug] [MainThread]: On master: BEGIN
+[0m19:47:15.565320 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m19:47:15.565806 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:47:15.565980 [debug] [MainThread]: On master: COMMIT
+[0m19:47:15.566125 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:47:15.566255 [debug] [MainThread]: On master: COMMIT
+[0m19:47:15.566536 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:47:15.566679 [debug] [MainThread]: On master: Close
+[0m19:47:15.566894 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:47:15.567035 [debug] [MainThread]: Connection 'model.chinook.stg_invoice_line' was properly closed.
+[0m19:47:15.567240 [info ] [MainThread]: 
+[0m19:47:15.567406 [info ] [MainThread]: Finished running 3 table models in 0 hours 0 minutes and 0.28 seconds (0.28s).
+[0m19:47:15.567846 [debug] [MainThread]: Command end result
+[0m19:47:15.592170 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/manifest.json
+[0m19:47:15.593700 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/semantic_manifest.json
+[0m19:47:15.595212 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/osi_document.json
+[0m19:47:15.599980 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/run_results.json
+[0m19:47:15.600202 [info ] [MainThread]: 
+[0m19:47:15.600415 [info ] [MainThread]: [31mCompleted with 2 errors, 0 partial successes, and 0 warnings:[0m
+[0m19:47:15.600598 [info ] [MainThread]: 
+[0m19:47:15.600809 [error] [MainThread]: [[31mERROR[0m]: in model stg_invoice (models/staging/stg_invoice.sql)
+[0m19:47:15.600994 [error] [MainThread]:   Runtime Error in model stg_invoice (models/staging/stg_invoice.sql)
+  IO Error: No files found that match the pattern "data/chinook_Invoice.csv"
+  
+  LINE 17: from read_csv_auto('data/chinook_Invoice.csv')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m19:47:15.601134 [info ] [MainThread]: 
+[0m19:47:15.601295 [info ] [MainThread]:   compiled code at target/compiled/chinook/models/staging/stg_invoice.sql
+[0m19:47:15.601430 [info ] [MainThread]: 
+[0m19:47:15.601594 [error] [MainThread]: [[31mERROR[0m]: in model stg_invoice_line (models/staging/stg_invoice_line.sql)
+[0m19:47:15.601755 [error] [MainThread]:   Runtime Error in model stg_invoice_line (models/staging/stg_invoice_line.sql)
+  IO Error: No files found that match the pattern "data/chinook_InvoiceLine.csv"
+  
+  LINE 20: from read_csv_auto('data/chinook_InvoiceLine.csv')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m19:47:15.601886 [info ] [MainThread]: 
+[0m19:47:15.602039 [info ] [MainThread]:   compiled code at target/compiled/chinook/models/staging/stg_invoice_line.sql
+[0m19:47:15.602170 [info ] [MainThread]: 
+[0m19:47:15.602335 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=2 SKIP=1 NO-OP=0 REUSED=0 TOTAL=3
+[0m19:47:15.605241 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 1.7193042, "process_in_blocks": "0", "process_kernel_time": 0.327763, "process_mem_max_rss": "179355648", "process_out_blocks": "0", "process_user_time": 2.340513}
+[0m19:47:15.605558 [debug] [MainThread]: Command `dbt run` failed at 19:47:15.605500 after 1.72 seconds
+[0m19:47:15.605804 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113c33260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113c45880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110044fe0>]}
+[0m19:47:15.606023 [debug] [MainThread]: Flushing usage events
+[0m19:47:16.419833 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:50:05.564094 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1147bb2f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114940770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1149404d0>]}
+
+
+============================== 19:50:05.568786 | 3d5966ab-f4a8-44f6-a742-1ef82c1e30a6 ==============================
+[0m19:50:05.568786 [info ] [MainThread]: Running with dbt=1.12.7
+[0m19:50:05.569243 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI', 'maximum_seed_size_mib': '1', 'debug': 'False', 'partial_parse': 'True', 'quiet': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'warn_error': 'None', 'cache_selected_only': 'False', 'hints_enabled': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'empty': 'False', 'printer_width': '80', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/logs', 'static_parser': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt run', 'version_check': 'True', 'target_path': 'None', 'introspect': 'True', 'write_json': 'True', 'log_format': 'default'}
+[0m19:50:05.749113 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3d5966ab-f4a8-44f6-a742-1ef82c1e30a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114baed80>]}
+[0m19:50:05.784177 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3d5966ab-f4a8-44f6-a742-1ef82c1e30a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1137854c0>]}
+[0m19:50:05.786556 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m19:50:05.858277 [debug] [MainThread]: checksum: 105a88e1ec7c51635f62ba6f922377930225f2ee01034ef12ccccfa2b285c480, vars: {}, profile: chinook, target: dev, version: 1.12.7
+[0m19:50:05.987581 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m19:50:05.988551 [debug] [MainThread]: Partial parsing: updated file: chinook://models/staging/stg_invoice_line.sql
+[0m19:50:05.988974 [debug] [MainThread]: Partial parsing: updated file: chinook://models/staging/sources.yml
+[0m19:50:06.488005 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3d5966ab-f4a8-44f6-a742-1ef82c1e30a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115c3dd60>]}
+[0m19:50:06.549481 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/manifest.json
+[0m19:50:06.551616 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/semantic_manifest.json
+[0m19:50:06.566466 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/osi_document.json
+[0m19:50:06.574963 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3d5966ab-f4a8-44f6-a742-1ef82c1e30a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115ec8d70>]}
+[0m19:50:06.575274 [info ] [MainThread]: Found 3 models, 5 data tests, 5 sources, 512 macros
+[0m19:50:06.575474 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3d5966ab-f4a8-44f6-a742-1ef82c1e30a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115ed9280>]}
+[0m19:50:06.576651 [info ] [MainThread]: 
+[0m19:50:06.576853 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m19:50:06.577002 [info ] [MainThread]: 
+[0m19:50:06.577303 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m19:50:06.580270 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_chinook'
+[0m19:50:06.621766 [debug] [ThreadPool]: Using duckdb connection "list_chinook"
+[0m19:50:06.622086 [debug] [ThreadPool]: On list_chinook: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "list_chinook"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"chinook"'
+    
+  
+  
+[0m19:50:06.622260 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:50:06.724292 [debug] [ThreadPool]: SQL status: OK in 0.102 seconds
+[0m19:50:06.725651 [debug] [ThreadPool]: On list_chinook: Close
+[0m19:50:06.726180 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_chinook, now create_chinook_main)
+[0m19:50:06.726450 [debug] [ThreadPool]: Creating schema "database: "chinook"
+schema: "main"
+"
+[0m19:50:06.731305 [debug] [ThreadPool]: Using duckdb connection "create_chinook_main"
+[0m19:50:06.731511 [debug] [ThreadPool]: On create_chinook_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "create_chinook_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='chinook'
+        and type != 'duckdb'
+    
+  
+[0m19:50:06.731674 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m19:50:06.732989 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m19:50:06.733704 [debug] [ThreadPool]: Using duckdb connection "create_chinook_main"
+[0m19:50:06.733860 [debug] [ThreadPool]: On create_chinook_main: BEGIN
+[0m19:50:06.734302 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m19:50:06.734455 [debug] [ThreadPool]: Using duckdb connection "create_chinook_main"
+[0m19:50:06.734584 [debug] [ThreadPool]: On create_chinook_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "create_chinook_main"} */
+
+    
+    
+        create schema if not exists "chinook"."main"
+    
+[0m19:50:06.735356 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m19:50:06.735957 [debug] [ThreadPool]: On create_chinook_main: COMMIT
+[0m19:50:06.736150 [debug] [ThreadPool]: Using duckdb connection "create_chinook_main"
+[0m19:50:06.736302 [debug] [ThreadPool]: On create_chinook_main: COMMIT
+[0m19:50:06.736618 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m19:50:06.736772 [debug] [ThreadPool]: On create_chinook_main: Close
+[0m19:50:06.737578 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_chinook_main, now list_chinook_main)
+[0m19:50:06.740351 [debug] [ThreadPool]: Using duckdb connection "list_chinook_main"
+[0m19:50:06.740516 [debug] [ThreadPool]: On list_chinook_main: BEGIN
+[0m19:50:06.740650 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m19:50:06.740933 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m19:50:06.741079 [debug] [ThreadPool]: Using duckdb connection "list_chinook_main"
+[0m19:50:06.741219 [debug] [ThreadPool]: On list_chinook_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "list_chinook_main"} */
+select
+      'chinook' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'chinook'
+  
+[0m19:50:06.744244 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m19:50:06.744882 [debug] [ThreadPool]: On list_chinook_main: ROLLBACK
+[0m19:50:06.745154 [debug] [ThreadPool]: On list_chinook_main: Close
+[0m19:50:06.745474 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3d5966ab-f4a8-44f6-a742-1ef82c1e30a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114b3f410>]}
+[0m19:50:06.745837 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:50:06.746015 [debug] [MainThread]: On master: BEGIN
+[0m19:50:06.746165 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:50:06.746484 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:50:06.746636 [debug] [MainThread]: On master: COMMIT
+[0m19:50:06.746775 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:50:06.746910 [debug] [MainThread]: On master: COMMIT
+[0m19:50:06.747202 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:50:06.747456 [debug] [MainThread]: On master: Close
+[0m19:50:06.749537 [debug] [Thread-1 (]: Began running node model.chinook.stg_invoice
+[0m19:50:06.749833 [info ] [Thread-1 (]: 1 of 3 START sql table model main.stg_invoice .................................. [RUN]
+[0m19:50:06.750091 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_chinook_main, now model.chinook.stg_invoice)
+[0m19:50:06.750281 [debug] [Thread-1 (]: Began compiling node model.chinook.stg_invoice
+[0m19:50:06.753875 [debug] [Thread-1 (]: Writing injected SQL for node "model.chinook.stg_invoice"
+[0m19:50:06.754348 [debug] [Thread-1 (]: Began executing node model.chinook.stg_invoice
+[0m19:50:06.754888 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:50:06.755080 [debug] [Thread-1 (]: On model.chinook.stg_invoice: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice"} */
+select database_name, type from duckdb_databases()
+[0m19:50:06.755247 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:50:06.755724 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:06.756643 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:50:06.756858 [debug] [Thread-1 (]: On model.chinook.stg_invoice: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('chinook')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m19:50:06.761993 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m19:50:06.797487 [debug] [Thread-1 (]: Writing runtime sql for node "model.chinook.stg_invoice"
+[0m19:50:06.798232 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:50:06.798424 [debug] [Thread-1 (]: On model.chinook.stg_invoice: BEGIN
+[0m19:50:06.798801 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:06.798970 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:50:06.799152 [debug] [Thread-1 (]: On model.chinook.stg_invoice: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice"} */
+
+    
+
+    create  table
+      "chinook"."main"."stg_invoice__dbt_tmp"
+  
+    
+    as (
+      -- Passo 1: leggo la tabella grezza delle fatture
+-- Passo 2: rinomino le colonne e tengo solo quelle utili all'analisi
+select
+    InvoiceId   as invoice_id,
+    CustomerId  as customer_id,
+    InvoiceDate as invoice_date,
+    Total       as total
+from read_csv_auto('data/chinook.Invoice.csv')
+    );
+    
+  
+[0m19:50:06.825743 [debug] [Thread-1 (]: SQL status: OK in 0.026 seconds
+[0m19:50:06.828979 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:50:06.829191 [debug] [Thread-1 (]: On model.chinook.stg_invoice: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice"} */
+alter table "chinook"."main"."stg_invoice__dbt_tmp" rename to "stg_invoice"
+[0m19:50:06.830273 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:50:06.839912 [debug] [Thread-1 (]: On model.chinook.stg_invoice: COMMIT
+[0m19:50:06.840176 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:50:06.840365 [debug] [Thread-1 (]: On model.chinook.stg_invoice: COMMIT
+[0m19:50:06.842942 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:50:06.845520 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice"
+[0m19:50:06.845731 [debug] [Thread-1 (]: On model.chinook.stg_invoice: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice"} */
+
+      drop table if exists "chinook"."main"."stg_invoice__dbt_backup" cascade
+    
+[0m19:50:06.846190 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:06.847698 [debug] [Thread-1 (]: On model.chinook.stg_invoice: Close
+[0m19:50:06.848948 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3d5966ab-f4a8-44f6-a742-1ef82c1e30a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x114cb63c0>]}
+[0m19:50:06.849352 [info ] [Thread-1 (]: 1 of 3 OK created sql table model main.stg_invoice ............................. [[32mOK[0m in 0.10s]
+[0m19:50:06.849684 [debug] [Thread-1 (]: Finished running node model.chinook.stg_invoice
+[0m19:50:06.849907 [debug] [Thread-1 (]: Began running node model.chinook.stg_invoice_line
+[0m19:50:06.850219 [info ] [Thread-1 (]: 2 of 3 START sql table model main.stg_invoice_line ............................. [RUN]
+[0m19:50:06.850495 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.chinook.stg_invoice, now model.chinook.stg_invoice_line)
+[0m19:50:06.850681 [debug] [Thread-1 (]: Began compiling node model.chinook.stg_invoice_line
+[0m19:50:06.852970 [debug] [Thread-1 (]: Writing injected SQL for node "model.chinook.stg_invoice_line"
+[0m19:50:06.853578 [debug] [Thread-1 (]: Began executing node model.chinook.stg_invoice_line
+[0m19:50:06.855302 [debug] [Thread-1 (]: Writing runtime sql for node "model.chinook.stg_invoice_line"
+[0m19:50:06.855693 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice_line"
+[0m19:50:06.855876 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: BEGIN
+[0m19:50:06.856036 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:50:06.856481 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:06.856727 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice_line"
+[0m19:50:06.857043 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice_line"} */
+
+    
+
+    create  table
+      "chinook"."main"."stg_invoice_line__dbt_tmp"
+  
+    
+    as (
+      -- Passo 1: leggo la tabella grezza dichiarata in sources.yml
+-- Passo 2: rinomino le colonne con nomi chiari e uniformi
+-- Passo 3: calcolo l'importo della riga (prezzo x quantità)
+select
+    InvoiceLineId as invoice_line_id,   -- chiave primaria
+    InvoiceId     as invoice_id,        -- chiave esterna verso la fattura
+    TrackId       as track_id,          -- chiave esterna verso il brano
+    UnitPrice     as unit_price,
+    Quantity      as quantity,
+    UnitPrice * Quantity as line_amount
+from read_csv_auto('data/chinook.InvoiceLine.csv')
+    );
+    
+  
+[0m19:50:06.866080 [debug] [Thread-1 (]: SQL status: OK in 0.009 seconds
+[0m19:50:06.867362 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice_line"
+[0m19:50:06.867555 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice_line"} */
+alter table "chinook"."main"."stg_invoice_line__dbt_tmp" rename to "stg_invoice_line"
+[0m19:50:06.867984 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:06.868918 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: COMMIT
+[0m19:50:06.869097 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice_line"
+[0m19:50:06.869252 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: COMMIT
+[0m19:50:06.870307 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:50:06.871213 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.stg_invoice_line"
+[0m19:50:06.871414 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.stg_invoice_line"} */
+
+      drop table if exists "chinook"."main"."stg_invoice_line__dbt_backup" cascade
+    
+[0m19:50:06.871829 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:06.872756 [debug] [Thread-1 (]: On model.chinook.stg_invoice_line: Close
+[0m19:50:06.873106 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3d5966ab-f4a8-44f6-a742-1ef82c1e30a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115d6bef0>]}
+[0m19:50:06.873475 [info ] [Thread-1 (]: 2 of 3 OK created sql table model main.stg_invoice_line ........................ [[32mOK[0m in 0.02s]
+[0m19:50:06.873792 [debug] [Thread-1 (]: Finished running node model.chinook.stg_invoice_line
+[0m19:50:06.874275 [debug] [Thread-1 (]: Began running node model.chinook.fct_sales
+[0m19:50:06.874521 [info ] [Thread-1 (]: 3 of 3 START sql table model main.fct_sales .................................... [RUN]
+[0m19:50:06.874759 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.chinook.stg_invoice_line, now model.chinook.fct_sales)
+[0m19:50:06.874934 [debug] [Thread-1 (]: Began compiling node model.chinook.fct_sales
+[0m19:50:06.876110 [debug] [Thread-1 (]: Writing injected SQL for node "model.chinook.fct_sales"
+[0m19:50:06.876633 [debug] [Thread-1 (]: Began executing node model.chinook.fct_sales
+[0m19:50:06.878349 [debug] [Thread-1 (]: Writing runtime sql for node "model.chinook.fct_sales"
+[0m19:50:06.878786 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.fct_sales"
+[0m19:50:06.878964 [debug] [Thread-1 (]: On model.chinook.fct_sales: BEGIN
+[0m19:50:06.879120 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:50:06.879518 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:06.879730 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.fct_sales"
+[0m19:50:06.879918 [debug] [Thread-1 (]: On model.chinook.fct_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.fct_sales"} */
+
+    
+
+    create  table
+      "chinook"."main"."fct_sales__dbt_tmp"
+  
+    
+    as (
+      -- Passo 1: parto dai due modelli di staging (ref)
+-- Passo 2: li unisco con la chiave invoice_id
+select
+    l.invoice_line_id,
+    l.track_id,
+    i.customer_id,
+    i.invoice_date,
+    l.line_amount
+from "chinook"."main"."stg_invoice_line" l
+join "chinook"."main"."stg_invoice" i
+    on l.invoice_id = i.invoice_id
+    );
+    
+  
+[0m19:50:06.888154 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m19:50:06.889321 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.fct_sales"
+[0m19:50:06.889499 [debug] [Thread-1 (]: On model.chinook.fct_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.fct_sales"} */
+alter table "chinook"."main"."fct_sales__dbt_tmp" rename to "fct_sales"
+[0m19:50:06.889867 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:06.890745 [debug] [Thread-1 (]: On model.chinook.fct_sales: COMMIT
+[0m19:50:06.890922 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.fct_sales"
+[0m19:50:06.891075 [debug] [Thread-1 (]: On model.chinook.fct_sales: COMMIT
+[0m19:50:06.891969 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:50:06.892906 [debug] [Thread-1 (]: Using duckdb connection "model.chinook.fct_sales"
+[0m19:50:06.893093 [debug] [Thread-1 (]: On model.chinook.fct_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "model.chinook.fct_sales"} */
+
+      drop table if exists "chinook"."main"."fct_sales__dbt_backup" cascade
+    
+[0m19:50:06.893451 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:06.894079 [debug] [Thread-1 (]: On model.chinook.fct_sales: Close
+[0m19:50:06.894378 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3d5966ab-f4a8-44f6-a742-1ef82c1e30a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1162953a0>]}
+[0m19:50:06.894699 [info ] [Thread-1 (]: 3 of 3 OK created sql table model main.fct_sales ............................... [[32mOK[0m in 0.02s]
+[0m19:50:06.894988 [debug] [Thread-1 (]: Finished running node model.chinook.fct_sales
+[0m19:50:06.895632 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:50:06.895804 [debug] [MainThread]: On master: BEGIN
+[0m19:50:06.895944 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m19:50:06.896237 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:50:06.896383 [debug] [MainThread]: On master: COMMIT
+[0m19:50:06.896516 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:50:06.896642 [debug] [MainThread]: On master: COMMIT
+[0m19:50:06.896871 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:50:06.897008 [debug] [MainThread]: On master: Close
+[0m19:50:06.897204 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:50:06.897341 [debug] [MainThread]: Connection 'model.chinook.fct_sales' was properly closed.
+[0m19:50:06.897526 [info ] [MainThread]: 
+[0m19:50:06.897696 [info ] [MainThread]: Finished running 3 table models in 0 hours 0 minutes and 0.32 seconds (0.32s).
+[0m19:50:06.898161 [debug] [MainThread]: Command end result
+[0m19:50:06.919274 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/manifest.json
+[0m19:50:06.920760 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/semantic_manifest.json
+[0m19:50:06.922009 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/osi_document.json
+[0m19:50:06.926545 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/run_results.json
+[0m19:50:06.926722 [info ] [MainThread]: 
+[0m19:50:06.926919 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m19:50:06.927071 [info ] [MainThread]: 
+[0m19:50:06.927237 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m19:50:06.930094 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.4370718, "process_in_blocks": "0", "process_kernel_time": 0.365559, "process_mem_max_rss": "189546496", "process_out_blocks": "0", "process_user_time": 2.114912}
+[0m19:50:06.930386 [debug] [MainThread]: Command `dbt run` succeeded at 19:50:06.930332 after 1.44 seconds
+[0m19:50:06.930609 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1123a2540>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x115e6e510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1162a9c40>]}
+[0m19:50:06.930821 [debug] [MainThread]: Flushing usage events
+[0m19:50:07.863543 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:50:13.308426 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10680b350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108140860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1081405c0>]}
+
+
+============================== 19:50:13.312437 | e0f0359f-5dc2-4aba-8bb3-276b6ba00be9 ==============================
+[0m19:50:13.312437 [info ] [MainThread]: Running with dbt=1.12.7
+[0m19:50:13.312934 [debug] [MainThread]: running dbt with arguments {'hints_enabled': 'True', 'indirect_selection': 'eager', 'printer_width': '80', 'use_colors': 'True', 'fail_fast': 'False', 'profiles_dir': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI', 'maximum_seed_size_mib': '1', 'version_check': 'True', 'warn_error': 'None', 'log_path': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/logs', 'static_parser': 'True', 'cache_selected_only': 'False', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'empty': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt test', 'use_experimental_parser': 'False', 'debug': 'False', 'target_path': 'None', 'no_print': 'None', 'introspect': 'True'}
+[0m19:50:13.468134 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e0f0359f-5dc2-4aba-8bb3-276b6ba00be9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10810abd0>]}
+[0m19:50:13.502623 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e0f0359f-5dc2-4aba-8bb3-276b6ba00be9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10846ede0>]}
+[0m19:50:13.508638 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m19:50:13.584612 [debug] [MainThread]: checksum: 105a88e1ec7c51635f62ba6f922377930225f2ee01034ef12ccccfa2b285c480, vars: {}, profile: chinook, target: dev, version: 1.12.7
+[0m19:50:13.685558 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:50:13.685849 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:50:13.686022 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:50:13.692369 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e0f0359f-5dc2-4aba-8bb3-276b6ba00be9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1083b05c0>]}
+[0m19:50:13.826731 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/manifest.json
+[0m19:50:13.828461 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/semantic_manifest.json
+[0m19:50:13.842214 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/osi_document.json
+[0m19:50:13.856071 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e0f0359f-5dc2-4aba-8bb3-276b6ba00be9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108033ad0>]}
+[0m19:50:13.856415 [info ] [MainThread]: Found 3 models, 5 data tests, 5 sources, 512 macros
+[0m19:50:13.856620 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e0f0359f-5dc2-4aba-8bb3-276b6ba00be9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1091a4b60>]}
+[0m19:50:13.857817 [info ] [MainThread]: 
+[0m19:50:13.858018 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m19:50:13.858173 [info ] [MainThread]: 
+[0m19:50:13.858456 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m19:50:13.861331 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_chinook_main'
+[0m19:50:13.899481 [debug] [ThreadPool]: Using duckdb connection "list_chinook_main"
+[0m19:50:13.899776 [debug] [ThreadPool]: On list_chinook_main: BEGIN
+[0m19:50:13.899942 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:50:13.924700 [debug] [ThreadPool]: SQL status: OK in 0.025 seconds
+[0m19:50:13.924980 [debug] [ThreadPool]: Using duckdb connection "list_chinook_main"
+[0m19:50:13.925165 [debug] [ThreadPool]: On list_chinook_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "list_chinook_main"} */
+select
+      'chinook' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'chinook'
+  
+[0m19:50:13.930502 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m19:50:13.931640 [debug] [ThreadPool]: On list_chinook_main: ROLLBACK
+[0m19:50:13.932041 [debug] [ThreadPool]: On list_chinook_main: Close
+[0m19:50:13.932725 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e0f0359f-5dc2-4aba-8bb3-276b6ba00be9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108518470>]}
+[0m19:50:13.933021 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:50:13.933185 [debug] [MainThread]: On master: BEGIN
+[0m19:50:13.933326 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m19:50:13.933651 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:50:13.933833 [debug] [MainThread]: On master: COMMIT
+[0m19:50:13.933985 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:50:13.934126 [debug] [MainThread]: On master: COMMIT
+[0m19:50:13.934380 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:50:13.934523 [debug] [MainThread]: On master: Close
+[0m19:50:13.936145 [debug] [Thread-1 (]: Began running node test.chinook.not_null_stg_invoice_invoice_id.01df371aae
+[0m19:50:13.936361 [info ] [Thread-1 (]: 1 of 5 START test not_null_stg_invoice_invoice_id .............................. [RUN]
+[0m19:50:13.936618 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_chinook_main, now test.chinook.not_null_stg_invoice_invoice_id.01df371aae)
+[0m19:50:13.936802 [debug] [Thread-1 (]: Began compiling node test.chinook.not_null_stg_invoice_invoice_id.01df371aae
+[0m19:50:13.948862 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"
+[0m19:50:13.949622 [debug] [Thread-1 (]: Began executing node test.chinook.not_null_stg_invoice_invoice_id.01df371aae
+[0m19:50:13.950266 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"
+[0m19:50:13.950473 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_invoice_id.01df371aae: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"} */
+select database_name, type from duckdb_databases()
+[0m19:50:13.950643 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:50:13.951386 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:50:13.952267 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"
+[0m19:50:13.952490 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_invoice_id.01df371aae: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('chinook')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m19:50:13.956999 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m19:50:13.967458 [debug] [Thread-1 (]: Writing runtime sql for node "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"
+[0m19:50:13.968139 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"
+[0m19:50:13.968335 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_invoice_id.01df371aae: BEGIN
+[0m19:50:13.968728 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:13.968952 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"
+[0m19:50:13.969142 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_invoice_id.01df371aae: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select invoice_id
+from "chinook"."main"."stg_invoice"
+where invoice_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m19:50:13.971033 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:50:13.973792 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_invoice_id.01df371aae: ROLLBACK
+[0m19:50:13.974139 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_invoice_id.01df371aae: Close
+[0m19:50:13.974499 [info ] [Thread-1 (]: 1 of 5 PASS not_null_stg_invoice_invoice_id .................................... [[32mPASS[0m in 0.04s]
+[0m19:50:13.974808 [debug] [Thread-1 (]: Finished running node test.chinook.not_null_stg_invoice_invoice_id.01df371aae
+[0m19:50:13.975015 [debug] [Thread-1 (]: Began running node test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8
+[0m19:50:13.975264 [info ] [Thread-1 (]: 2 of 5 START test not_null_stg_invoice_line_invoice_line_id .................... [RUN]
+[0m19:50:13.975537 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.chinook.not_null_stg_invoice_invoice_id.01df371aae, now test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8)
+[0m19:50:13.975723 [debug] [Thread-1 (]: Began compiling node test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8
+[0m19:50:13.979613 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8"
+[0m19:50:13.980017 [debug] [Thread-1 (]: Began executing node test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8
+[0m19:50:13.981077 [debug] [Thread-1 (]: Writing runtime sql for node "test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8"
+[0m19:50:13.981549 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8"
+[0m19:50:13.981734 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8: BEGIN
+[0m19:50:13.981897 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:50:13.982291 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:13.982481 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8"
+[0m19:50:13.982649 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select invoice_line_id
+from "chinook"."main"."stg_invoice_line"
+where invoice_line_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m19:50:13.983432 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:50:13.984272 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8: ROLLBACK
+[0m19:50:13.984580 [debug] [Thread-1 (]: On test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8: Close
+[0m19:50:13.984889 [info ] [Thread-1 (]: 2 of 5 PASS not_null_stg_invoice_line_invoice_line_id .......................... [[32mPASS[0m in 0.01s]
+[0m19:50:13.985177 [debug] [Thread-1 (]: Finished running node test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8
+[0m19:50:13.985567 [debug] [Thread-1 (]: Began running node test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da
+[0m19:50:13.985993 [info ] [Thread-1 (]: 3 of 5 START test relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_  [RUN]
+[0m19:50:13.986556 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8, now test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da)
+[0m19:50:13.986799 [debug] [Thread-1 (]: Began compiling node test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da
+[0m19:50:13.997820 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da"
+[0m19:50:13.998459 [debug] [Thread-1 (]: Began executing node test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da
+[0m19:50:13.999560 [debug] [Thread-1 (]: Writing runtime sql for node "test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da"
+[0m19:50:14.000001 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da"
+[0m19:50:14.000181 [debug] [Thread-1 (]: On test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da: BEGIN
+[0m19:50:14.000351 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:50:14.000890 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:50:14.001110 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da"
+[0m19:50:14.001348 [debug] [Thread-1 (]: On test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select invoice_id as from_field
+    from "chinook"."main"."stg_invoice_line"
+    where invoice_id is not null
+),
+
+parent as (
+    select invoice_id as to_field
+    from "chinook"."main"."stg_invoice"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m19:50:14.005155 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m19:50:14.006287 [debug] [Thread-1 (]: On test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da: ROLLBACK
+[0m19:50:14.006675 [debug] [Thread-1 (]: On test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da: Close
+[0m19:50:14.007043 [info ] [Thread-1 (]: 3 of 5 PASS relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_  [[32mPASS[0m in 0.02s]
+[0m19:50:14.007361 [debug] [Thread-1 (]: Finished running node test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da
+[0m19:50:14.007562 [debug] [Thread-1 (]: Began running node test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b
+[0m19:50:14.007803 [info ] [Thread-1 (]: 4 of 5 START test unique_stg_invoice_invoice_id ................................ [RUN]
+[0m19:50:14.008091 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da, now test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b)
+[0m19:50:14.008279 [debug] [Thread-1 (]: Began compiling node test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b
+[0m19:50:14.014450 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b"
+[0m19:50:14.015017 [debug] [Thread-1 (]: Began executing node test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b
+[0m19:50:14.015996 [debug] [Thread-1 (]: Writing runtime sql for node "test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b"
+[0m19:50:14.016435 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b"
+[0m19:50:14.016617 [debug] [Thread-1 (]: On test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b: BEGIN
+[0m19:50:14.016777 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:50:14.017294 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:14.017502 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b"
+[0m19:50:14.017683 [debug] [Thread-1 (]: On test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    invoice_id as unique_field,
+    count(*) as n_records
+
+from "chinook"."main"."stg_invoice"
+where invoice_id is not null
+group by invoice_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m19:50:14.020107 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m19:50:14.021110 [debug] [Thread-1 (]: On test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b: ROLLBACK
+[0m19:50:14.021434 [debug] [Thread-1 (]: On test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b: Close
+[0m19:50:14.021781 [info ] [Thread-1 (]: 4 of 5 PASS unique_stg_invoice_invoice_id ...................................... [[32mPASS[0m in 0.01s]
+[0m19:50:14.022137 [debug] [Thread-1 (]: Finished running node test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b
+[0m19:50:14.022434 [debug] [Thread-1 (]: Began running node test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b
+[0m19:50:14.022890 [info ] [Thread-1 (]: 5 of 5 START test unique_stg_invoice_line_invoice_line_id ...................... [RUN]
+[0m19:50:14.023314 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b, now test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b)
+[0m19:50:14.023672 [debug] [Thread-1 (]: Began compiling node test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b
+[0m19:50:14.028332 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b"
+[0m19:50:14.028900 [debug] [Thread-1 (]: Began executing node test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b
+[0m19:50:14.029935 [debug] [Thread-1 (]: Writing runtime sql for node "test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b"
+[0m19:50:14.030328 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b"
+[0m19:50:14.030509 [debug] [Thread-1 (]: On test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b: BEGIN
+[0m19:50:14.030670 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m19:50:14.031076 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m19:50:14.031232 [debug] [Thread-1 (]: Using duckdb connection "test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b"
+[0m19:50:14.031405 [debug] [Thread-1 (]: On test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "node_id": "test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    invoice_line_id as unique_field,
+    count(*) as n_records
+
+from "chinook"."main"."stg_invoice_line"
+where invoice_line_id is not null
+group by invoice_line_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m19:50:14.032628 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m19:50:14.033621 [debug] [Thread-1 (]: On test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b: ROLLBACK
+[0m19:50:14.033960 [debug] [Thread-1 (]: On test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b: Close
+[0m19:50:14.034295 [info ] [Thread-1 (]: 5 of 5 PASS unique_stg_invoice_line_invoice_line_id ............................ [[32mPASS[0m in 0.01s]
+[0m19:50:14.034586 [debug] [Thread-1 (]: Finished running node test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b
+[0m19:50:14.035336 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:50:14.035533 [debug] [MainThread]: On master: BEGIN
+[0m19:50:14.035682 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m19:50:14.036042 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:50:14.036191 [debug] [MainThread]: On master: COMMIT
+[0m19:50:14.036333 [debug] [MainThread]: Using duckdb connection "master"
+[0m19:50:14.036461 [debug] [MainThread]: On master: COMMIT
+[0m19:50:14.036745 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m19:50:14.036888 [debug] [MainThread]: On master: Close
+[0m19:50:14.037100 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:50:14.037239 [debug] [MainThread]: Connection 'test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b' was properly closed.
+[0m19:50:14.037399 [info ] [MainThread]: 
+[0m19:50:14.037561 [info ] [MainThread]: Finished running 5 data tests in 0 hours 0 minutes and 0.18 seconds (0.18s).
+[0m19:50:14.038252 [debug] [MainThread]: Command end result
+[0m19:50:14.060289 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/manifest.json
+[0m19:50:14.061838 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/semantic_manifest.json
+[0m19:50:14.063067 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/osi_document.json
+[0m19:50:14.067885 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/run_results.json
+[0m19:50:14.068094 [info ] [MainThread]: 
+[0m19:50:14.068311 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m19:50:14.068472 [info ] [MainThread]: 
+[0m19:50:14.068643 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m19:50:14.071139 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 0.8245731, "process_in_blocks": "0", "process_kernel_time": 0.266224, "process_mem_max_rss": "172097536", "process_out_blocks": "0", "process_user_time": 1.579484}
+[0m19:50:14.071477 [debug] [MainThread]: Command `dbt test` succeeded at 19:50:14.071419 after 0.82 seconds
+[0m19:50:14.071702 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109201730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1081549b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10857e7b0>]}
+[0m19:50:14.071919 [debug] [MainThread]: Flushing usage events
+[0m19:50:14.775821 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:51:24.613799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b7d6420>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba40860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ba405c0>]}
+
+
+============================== 19:51:24.617809 | 2d68915f-269a-49bf-89fb-38f1660573b3 ==============================
+[0m19:51:24.617809 [info ] [MainThread]: Running with dbt=1.12.7
+[0m19:51:24.618212 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'no_print': 'None', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'version_check': 'True', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'log_path': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/logs', 'introspect': 'True', 'profiles_dir': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI', 'write_json': 'True', 'printer_width': '80', 'cache_selected_only': 'False', 'log_format': 'default', 'quiet': 'False', 'use_experimental_parser': 'False', 'hints_enabled': 'True', 'invocation_command': 'dbt docs generate', 'empty': 'None', 'debug': 'False', 'indirect_selection': 'eager'}
+[0m19:51:24.803807 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2d68915f-269a-49bf-89fb-38f1660573b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aae93a0>]}
+[0m19:51:24.854330 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2d68915f-269a-49bf-89fb-38f1660573b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b7a0fb0>]}
+[0m19:51:24.857283 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m19:51:24.962444 [debug] [MainThread]: checksum: 105a88e1ec7c51635f62ba6f922377930225f2ee01034ef12ccccfa2b285c480, vars: {}, profile: chinook, target: dev, version: 1.12.7
+[0m19:51:25.068500 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:51:25.068890 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:51:25.069083 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:51:25.075750 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2d68915f-269a-49bf-89fb-38f1660573b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c083410>]}
+[0m19:51:25.111834 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2d68915f-269a-49bf-89fb-38f1660573b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c4ac260>]}
+[0m19:51:25.112255 [info ] [MainThread]: Found 3 models, 5 data tests, 5 sources, 512 macros
+[0m19:51:25.112490 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2d68915f-269a-49bf-89fb-38f1660573b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108f49460>]}
+[0m19:51:25.114028 [info ] [MainThread]: 
+[0m19:51:25.114323 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m19:51:25.114507 [info ] [MainThread]: 
+[0m19:51:25.114832 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m19:51:25.117749 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_chinook_main'
+[0m19:51:25.209271 [debug] [ThreadPool]: Using duckdb connection "list_chinook_main"
+[0m19:51:25.209590 [debug] [ThreadPool]: On list_chinook_main: BEGIN
+[0m19:51:25.209772 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:51:25.302786 [debug] [ThreadPool]: SQL status: OK in 0.093 seconds
+[0m19:51:25.303138 [debug] [ThreadPool]: Using duckdb connection "list_chinook_main"
+[0m19:51:25.303332 [debug] [ThreadPool]: On list_chinook_main: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "list_chinook_main"} */
+select
+      'chinook' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'chinook'
+  
+[0m19:51:25.318784 [debug] [ThreadPool]: SQL status: OK in 0.015 seconds
+[0m19:51:25.320294 [debug] [ThreadPool]: On list_chinook_main: ROLLBACK
+[0m19:51:25.320645 [debug] [ThreadPool]: On list_chinook_main: Close
+[0m19:51:25.321409 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2d68915f-269a-49bf-89fb-38f1660573b3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10be3f500>]}
+[0m19:51:25.323356 [debug] [Thread-1 (]: Began running node model.chinook.stg_invoice
+[0m19:51:25.323635 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_chinook_main, now model.chinook.stg_invoice)
+[0m19:51:25.323836 [debug] [Thread-1 (]: Began compiling node model.chinook.stg_invoice
+[0m19:51:25.327830 [debug] [Thread-1 (]: Writing injected SQL for node "model.chinook.stg_invoice"
+[0m19:51:25.328471 [debug] [Thread-1 (]: Began executing node model.chinook.stg_invoice
+[0m19:51:25.328863 [debug] [Thread-1 (]: Finished running node model.chinook.stg_invoice
+[0m19:51:25.329072 [debug] [Thread-1 (]: Began running node model.chinook.stg_invoice_line
+[0m19:51:25.329334 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.chinook.stg_invoice, now model.chinook.stg_invoice_line)
+[0m19:51:25.329551 [debug] [Thread-1 (]: Began compiling node model.chinook.stg_invoice_line
+[0m19:51:25.330599 [debug] [Thread-1 (]: Writing injected SQL for node "model.chinook.stg_invoice_line"
+[0m19:51:25.330970 [debug] [Thread-1 (]: Began executing node model.chinook.stg_invoice_line
+[0m19:51:25.331451 [debug] [Thread-1 (]: Finished running node model.chinook.stg_invoice_line
+[0m19:51:25.331663 [debug] [Thread-1 (]: Began running node test.chinook.not_null_stg_invoice_invoice_id.01df371aae
+[0m19:51:25.331918 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.chinook.stg_invoice_line, now test.chinook.not_null_stg_invoice_invoice_id.01df371aae)
+[0m19:51:25.332171 [debug] [Thread-1 (]: Began compiling node test.chinook.not_null_stg_invoice_invoice_id.01df371aae
+[0m19:51:25.340295 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.not_null_stg_invoice_invoice_id.01df371aae"
+[0m19:51:25.340904 [debug] [Thread-1 (]: Began executing node test.chinook.not_null_stg_invoice_invoice_id.01df371aae
+[0m19:51:25.341314 [debug] [Thread-1 (]: Finished running node test.chinook.not_null_stg_invoice_invoice_id.01df371aae
+[0m19:51:25.341533 [debug] [Thread-1 (]: Began running node test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b
+[0m19:51:25.341769 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.chinook.not_null_stg_invoice_invoice_id.01df371aae, now test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b)
+[0m19:51:25.341975 [debug] [Thread-1 (]: Began compiling node test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b
+[0m19:51:25.347049 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b"
+[0m19:51:25.347454 [debug] [Thread-1 (]: Began executing node test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b
+[0m19:51:25.347808 [debug] [Thread-1 (]: Finished running node test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b
+[0m19:51:25.348012 [debug] [Thread-1 (]: Began running node model.chinook.fct_sales
+[0m19:51:25.348248 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.chinook.unique_stg_invoice_invoice_id.ff62a93d3b, now model.chinook.fct_sales)
+[0m19:51:25.348443 [debug] [Thread-1 (]: Began compiling node model.chinook.fct_sales
+[0m19:51:25.349447 [debug] [Thread-1 (]: Writing injected SQL for node "model.chinook.fct_sales"
+[0m19:51:25.349791 [debug] [Thread-1 (]: Began executing node model.chinook.fct_sales
+[0m19:51:25.350128 [debug] [Thread-1 (]: Finished running node model.chinook.fct_sales
+[0m19:51:25.350320 [debug] [Thread-1 (]: Began running node test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8
+[0m19:51:25.350543 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.chinook.fct_sales, now test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8)
+[0m19:51:25.350728 [debug] [Thread-1 (]: Began compiling node test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8
+[0m19:51:25.355066 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8"
+[0m19:51:25.355631 [debug] [Thread-1 (]: Began executing node test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8
+[0m19:51:25.356006 [debug] [Thread-1 (]: Finished running node test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8
+[0m19:51:25.356209 [debug] [Thread-1 (]: Began running node test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da
+[0m19:51:25.356432 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.chinook.not_null_stg_invoice_line_invoice_line_id.c9cc6cb0b8, now test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da)
+[0m19:51:25.356623 [debug] [Thread-1 (]: Began compiling node test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da
+[0m19:51:25.365919 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da"
+[0m19:51:25.366412 [debug] [Thread-1 (]: Began executing node test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da
+[0m19:51:25.366774 [debug] [Thread-1 (]: Finished running node test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da
+[0m19:51:25.366974 [debug] [Thread-1 (]: Began running node test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b
+[0m19:51:25.367206 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.chinook.relationships_stg_invoice_line_invoice_id__invoice_id__ref_stg_invoice_.eacc74c6da, now test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b)
+[0m19:51:25.367395 [debug] [Thread-1 (]: Began compiling node test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b
+[0m19:51:25.370857 [debug] [Thread-1 (]: Writing injected SQL for node "test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b"
+[0m19:51:25.371232 [debug] [Thread-1 (]: Began executing node test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b
+[0m19:51:25.371563 [debug] [Thread-1 (]: Finished running node test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b
+[0m19:51:25.372191 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:51:25.372353 [debug] [MainThread]: Connection 'test.chinook.unique_stg_invoice_line_invoice_line_id.77928a3e6b' was properly closed.
+[0m19:51:25.373087 [debug] [MainThread]: Command end result
+[0m19:51:25.434618 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/manifest.json
+[0m19:51:25.437032 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/semantic_manifest.json
+[0m19:51:25.451951 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/osi_document.json
+[0m19:51:25.457031 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/run_results.json
+[0m19:51:25.459507 [debug] [MainThread]: Acquiring new duckdb connection 'generate_catalog'
+[0m19:51:25.459688 [info ] [MainThread]: Building catalog
+[0m19:51:25.465480 [debug] [ThreadPool]: Acquiring new duckdb connection 'chinook.information_schema'
+[0m19:51:25.472852 [debug] [ThreadPool]: Using duckdb connection "chinook.information_schema"
+[0m19:51:25.473287 [debug] [ThreadPool]: On chinook.information_schema: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "chinook", "target_name": "dev", "connection_name": "chinook.information_schema"} */
+
+    
+    with tables as (
+      select *
+    from (
+        select
+            t.database_name as table_database,
+            t.schema_name as table_schema,
+            t.table_name as table_name,
+            'BASE TABLE' as table_type,
+            t.comment as table_comment
+        from duckdb_tables() t
+        where upper(t.database_name) = upper('chinook')
+
+        union all
+
+        select
+            v.database_name as table_database,
+            v.schema_name as table_schema,
+            v.view_name as table_name,
+            'VIEW' as table_type,
+            v.comment as table_comment
+        from duckdb_views() v
+        where upper(v.database_name) = upper('chinook')
+    ) catalog_tables
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_invoice_line')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('InvoiceLine')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('Invoice')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_invoice')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('Genre')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('Customer')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('fct_sales')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('Track')
+                ))
+    
+    ),
+    columns as (
+      select *
+    from (
+        select
+            c.database_name as table_database,
+            c.schema_name as table_schema,
+            c.table_name as table_name,
+            c.column_name as column_name,
+            c.column_index as column_index,
+            c.data_type as column_type,
+            c.comment as column_comment
+        from duckdb_columns() c
+        where upper(c.database_name) = upper('chinook')
+    ) catalog_columns
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_invoice_line')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('InvoiceLine')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('Invoice')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_invoice')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('Genre')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('Customer')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('fct_sales')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('chinook')
+                    and upper(table_name) = upper('Track')
+                ))
+    
+    )
+    select
+        tables.table_database,
+        tables.table_schema,
+        tables.table_name,
+        tables.table_type,
+        tables.table_comment,
+        columns.column_name,
+        columns.column_index,
+        columns.column_type,
+        columns.column_comment,
+        null as table_owner
+    from tables
+    join columns using (table_database, table_schema, table_name)
+    order by table_schema, table_name, column_index
+  
+  
+[0m19:51:25.473565 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:51:25.490119 [debug] [ThreadPool]: SQL status: OK in 0.016 seconds
+[0m19:51:25.492151 [debug] [ThreadPool]: On chinook.information_schema: Close
+[0m19:51:25.498928 [debug] [MainThread]: Wrote artifact CatalogArtifact to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/catalog.json
+[0m19:51:25.521031 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/manifest.json
+[0m19:51:25.522832 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/semantic_manifest.json
+[0m19:51:25.524093 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/osi_document.json
+[0m19:51:25.524273 [info ] [MainThread]: Catalog written to /Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/target/catalog.json
+[0m19:51:25.527647 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": true, "command_wall_clock_time": 0.97836816, "process_in_blocks": "0", "process_kernel_time": 0.33814, "process_mem_max_rss": "167362560", "process_out_blocks": "0", "process_user_time": 1.597997}
+[0m19:51:25.528041 [debug] [MainThread]: Command `dbt docs generate` succeeded at 19:51:25.527978 after 0.98 seconds
+[0m19:51:25.528264 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m19:51:25.528418 [debug] [MainThread]: Connection 'chinook.information_schema' was properly closed.
+[0m19:51:25.528616 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c8aea50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10beafc20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c0a2600>]}
+[0m19:51:25.528843 [debug] [MainThread]: Flushing usage events
+[0m19:51:26.351335 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:51:44.346777 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1061a4770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1124cae70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1124cac00>]}
+
+
+============================== 19:51:44.350745 | 81d895a7-1b48-423a-9635-6fdf78df4232 ==============================
+[0m19:51:44.350745 [info ] [MainThread]: Running with dbt=1.12.7
+[0m19:51:44.351169 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'debug': 'False', 'version_check': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'no_print': 'None', 'warn_error': 'None', 'quiet': 'False', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'hints_enabled': 'True', 'empty': 'None', 'partial_parse': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'invocation_command': 'dbt docs serve', 'static_parser': 'True', 'profiles_dir': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI', 'log_path': '/Users/gian/Desktop/Data Analyst/Progetto W16D4, BI/logs', 'target_path': 'None', 'fail_fast': 'False'}
+[0m19:51:44.538195 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '81d895a7-1b48-423a-9635-6fdf78df4232', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1062d1c40>]}
+[0m19:51:44.588905 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '81d895a7-1b48-423a-9635-6fdf78df4232', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1124cac90>]}

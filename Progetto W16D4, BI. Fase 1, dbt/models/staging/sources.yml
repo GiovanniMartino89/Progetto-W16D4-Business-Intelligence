@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: chinook
+    tables:
+      - name: Customer
+        meta:
+          external_location: "read_csv_auto('data/chinook.Customer.csv')"
+      - name: Invoice
+        meta:
+          external_location: "read_csv_auto('data/chinook.Invoice.csv')"
+      - name: InvoiceLine
+        meta:
+          external_location: "read_csv_auto('data/chinook.InvoiceLine.csv')"
+      - name: Track
+        meta:
+          external_location: "read_csv_auto('data/chinook.Track.csv')"
+      - name: Genre
+        meta:
+          external_location: "read_csv_auto('data/chinook.Genre.csv')"

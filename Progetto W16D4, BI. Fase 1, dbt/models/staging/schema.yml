@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: stg_invoice_line
+    columns:
+      - name: invoice_line_id
+        data_tests:
+          - unique        # nessuna riga duplicata
+          - not_null      # la chiave non può mancare
+      - name: invoice_id
+        data_tests:
+          - relationships:   # ogni riga deve avere una fattura esistente
+              arguments:
+                to: ref('stg_invoice')
+                field: invoice_id
+  - name: stg_invoice
+    columns:
+      - name: invoice_id
+        data_tests:
+          - unique
+          - not_null

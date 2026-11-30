@@ -1,0 +1,1157 @@
+==================== 2026-11-29T18:45:18.024317Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-11-29T18:45:18.024947Z | 32bb7b53-c469-4785-ad6a-bd002444c364 ====================
+18:45:18.025027 [info ]: Starting dbt LSP server
+18:45:18.025080 [info ]: Connecting to LSP client on port 8000
+18:45:18.025329 [info ]: Successfully connected to LSP client
+18:45:18.025358 [info ]: Creating LSP service...
+18:45:18.027001 [info ]: Creating LSP server...
+18:45:18.027016 [info ]: Starting LSP server...
+18:45:18.446570 [info ]: Loading profiles.yml
+==================== 2026-11-29T18:45:18.489614Z | 20e4c35c-703f-4e27-991a-978df053b74b ====================
+18:45:18.489790 [info ]: Started loading project
+18:45:18.490668 [info ]: Loading profiles.yml
+18:45:18.691131 [debug]:    Started loading packages
+18:45:18.692006 [debug]:     Loaded [  0.00s] packages
+18:45:18.693289 [info ]: Finished loading project [  0.20s]
+18:45:18.693989 [info ]: Started parsing (2 nodes)
+18:45:18.720038 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+18:45:18.720080 [debug]:    Started building model nodes
+18:45:18.720085 [debug]:    Started building model nodes
+18:45:18.720109 [debug]:   Finished [  0.00s] building model nodes
+18:45:18.720111 [debug]:   Finished [  0.00s] building model nodes
+18:45:18.720804 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:7:9
+18:45:18.721209 [debug]:    Started resolving data tests
+18:45:18.721210 [debug]:    Started resolving data tests
+18:45:18.721303 [debug]:   Finished [  0.00s] resolving data tests
+18:45:18.721304 [debug]:   Finished [  0.00s] resolving data tests
+18:45:18.721378 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:19:9
+18:45:18.721505 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:10:9
+18:45:18.721637 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:13:9
+18:45:18.721997 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:16:9
+18:45:18.723613 [debug]:    Started building model nodes
+18:45:18.724492 [debug]:   Finished [  0.00s] building model nodes
+18:45:18.724878 [debug]:    Started resolving data tests
+18:45:18.724898 [debug]:   Finished [  0.00s] resolving data tests
+18:45:18.724969 [debug]: Finished parsing models/staging/stg_invoice.sql [  0.00s]
+18:45:18.725301 [debug]:    Started typechecking macros
+18:45:18.820831 [debug]:   Finished [  0.10s] typechecking macros
+18:45:18.821767 [info ]: Finished parsing [  0.13s] (2 nodes, 0 skipped, 0 errors)
+18:45:18.822319 [info ]: Cached model count updated: 1 models (estimate)
+18:45:18.822330 [info ]: Cached model count updated: 1 models (accurate)
+18:45:18.822557 [info ]: Started scheduling
+18:45:18.822973 [info ]: Finished scheduling [  0.00s]
+18:45:18.822981 [debug]: Compilation - 1 nodes selected: {"model.chinook.stg_invoice"}
+18:45:18.823050 [info ]: Started scheduling
+18:45:18.823066 [info ]: Finished scheduling [  0.00s]
+18:45:18.823419 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "chinook", schema: "chinook", table: "Invoice" }) and interval: None
+18:45:18.825411 [info ]: Started building task graph
+18:45:18.825763 [info ]: Finished building task graph [  0.00s]
+18:45:18.833607 [info ]: Started rendering (1 nodes)
+18:45:18.833659 [info ]: Started model main.stg_invoice
+18:45:18.833667 [debug]: Started rendering model main.stg_invoice
+18:45:18.835072 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:45:18.835303 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:45:18.835317 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:18.835434 [info ]: Started analyzing (1 nodes)
+18:45:18.835455 [debug]: Started analyzing model main.stg_invoice
+18:45:18.840691 [debug]: Finished analyzing [  0.01s] model main.stg_invoice [success]
+18:45:18.840705 [info ]: Finished analyzing [  0.01s] (1 nodes, 0 skipped, 0 errors)
+18:45:18.840710 [info ]:  Succeeded model main.stg_invoice (table) [1 of 1 in 0.01s]
+18:45:18.843430 [info ]: Started scheduling
+18:45:18.843462 [info ]: Finished scheduling [  0.00s]
+18:45:18.843563 [info ]: suggestion: Run 'dbt deps' to see the latest dbt v2 compatible packages. For compatibility errors, try the autofix script: https://github.com/dbt-labs/dbt-autofix. Upgrading to dbt v2 requires updates to your project -- work with your team and follow our upgrade guide: https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2
+18:45:18.843563 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 5 errors for target 'dev' [353ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+18:45:18.843645 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-29T18:45:20.028228Z | 875d338f-16f2-4669-b1a2-c9eeddebe7de ====================
+18:45:20.028315 [info ]: Started loading project
+18:45:20.028693 [info ]: Loading profiles.yml
+18:45:20.032016 [info ]: Finished loading project [  0.00s]
+18:45:20.046793 [info ]: Cached model count updated: 1 models (estimate)
+18:45:20.046844 [info ]: Cached model count updated: 1 models (accurate)
+18:45:20.046885 [info ]: Started scheduling
+18:45:20.046945 [info ]: Finished scheduling [  0.00s]
+18:45:20.046962 [debug]: Compilation - 1 nodes selected: {"model.chinook.stg_invoice"}
+18:45:20.047928 [info ]: Started building task graph
+18:45:20.047969 [info ]: Finished building task graph [  0.00s]
+18:45:20.053220 [info ]: Started rendering (1 nodes)
+18:45:20.053239 [info ]: Started model main.stg_invoice
+18:45:20.053252 [debug]: Started rendering model main.stg_invoice
+18:45:20.053577 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:45:20.053688 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:45:20.053706 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:20.053728 [info ]: Started analyzing (1 nodes)
+18:45:20.053737 [debug]: Started analyzing model main.stg_invoice
+18:45:20.054278 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:45:20.054288 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:20.054292 [info ]:  Succeeded model main.stg_invoice (table) [1 of 1 in 0.00s]
+18:45:20.056336 [info ]: Started scheduling
+18:45:20.056371 [info ]: Finished scheduling [  0.00s]
+18:45:20.056552 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [28ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+18:45:20.056624 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-29T18:45:21.149636Z | aa0811bd-afce-4b19-87ab-d07a2e8fc3cf ====================
+18:45:21.149701 [info ]: Started loading project
+18:45:21.149981 [info ]: Loading profiles.yml
+18:45:21.151630 [info ]: Finished loading project [  0.00s]
+18:45:21.163938 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [14ms]
+18:45:21.163989 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-29T18:45:22.336840Z | 2a819ee8-15ac-4fce-9612-ca915e584d8d ====================
+18:45:22.336945 [info ]: Started loading project
+18:45:22.337365 [info ]: Loading profiles.yml
+18:45:22.339364 [info ]: Finished loading project [  0.00s]
+18:45:22.352026 [info ]: Cached model count updated: 1 models (estimate)
+18:45:22.352054 [info ]: Cached model count updated: 1 models (accurate)
+18:45:22.352094 [info ]: Started scheduling
+18:45:22.352162 [info ]: Finished scheduling [  0.00s]
+18:45:22.352178 [debug]: Compilation - 1 nodes selected: {"model.chinook.stg_invoice"}
+18:45:22.352890 [info ]: Started building task graph
+18:45:22.352951 [info ]: Finished building task graph [  0.00s]
+18:45:22.356964 [info ]: Started rendering (1 nodes)
+18:45:22.356978 [info ]: Started model main.stg_invoice
+18:45:22.356989 [debug]: Started rendering model main.stg_invoice
+18:45:22.357243 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:45:22.357322 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:45:22.357331 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:22.357352 [info ]: Started analyzing (1 nodes)
+18:45:22.357356 [debug]: Started analyzing model main.stg_invoice
+18:45:22.357630 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:45:22.357636 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:22.357639 [info ]:  Succeeded model main.stg_invoice (table) [1 of 1 in 0.00s]
+18:45:22.359157 [info ]: Started scheduling
+18:45:22.359185 [info ]: Finished scheduling [  0.00s]
+18:45:22.359254 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [22ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+18:45:22.359304 [info ]: Cached model count updated: 1 models (accurate)
+==================== 2026-11-29T18:45:49.217183Z | 42f1d761-2ad5-4a98-a3a3-82955c43e261 ====================
+18:45:49.217262 [info ]: Started loading project
+18:45:49.217582 [info ]: Loading profiles.yml
+18:45:49.219628 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-29T18:45:49.220619Z | 37653c10-7870-4148-8f1c-09669184a0ef ====================
+18:45:49.220647 [info ]: Started loading project
+18:45:49.220780 [info ]: Loading profiles.yml
+18:45:49.400244 [debug]:    Started loading packages
+18:45:49.400928 [debug]:     Loaded [  0.00s] packages
+18:45:49.401550 [info ]: Finished loading project [  0.18s]
+18:45:49.401746 [info ]: Started parsing (3 nodes)
+18:45:49.423977 [debug]:    Started building model nodes
+18:45:49.424009 [debug]:   Finished [  0.00s] building model nodes
+18:45:49.423978 [debug]:    Started building model nodes
+18:45:49.424033 [debug]:   Finished [  0.00s] building model nodes
+18:45:49.424187 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+18:45:49.424650 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:7:9
+18:45:49.424902 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:19:9
+18:45:49.424931 [debug]:    Started resolving data tests
+18:45:49.424932 [debug]:    Started resolving data tests
+18:45:49.424971 [debug]:   Finished [  0.00s] resolving data tests
+18:45:49.424972 [debug]:   Finished [  0.00s] resolving data tests
+18:45:49.425024 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:10:9
+18:45:49.425137 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:13:9
+18:45:49.425271 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:16:9
+18:45:49.426460 [debug]: Finished parsing models/staging/stg_invoice.sql [  0.00s]
+18:45:49.426643 [debug]:    Started building model nodes
+18:45:49.427336 [debug]:   Finished [  0.00s] building model nodes
+18:45:49.427695 [debug]:    Started resolving data tests
+18:45:49.427712 [debug]:   Finished [  0.00s] resolving data tests
+18:45:49.427777 [debug]: Finished parsing models/staging/stg_invoice_line.sql [  0.00s]
+18:45:49.428136 [debug]:    Started typechecking macros
+18:45:49.524554 [debug]:   Finished [  0.10s] typechecking macros
+18:45:49.525334 [info ]: Finished parsing [  0.12s] (3 nodes, 0 skipped, 0 errors)
+18:45:49.525545 [info ]: Cached model count updated: 2 models (estimate)
+18:45:49.525557 [info ]: Cached model count updated: 2 models (accurate)
+18:45:49.525581 [info ]: Started scheduling
+18:45:49.525607 [info ]: Finished scheduling [  0.00s]
+18:45:49.525613 [debug]: Compilation - 0 nodes selected: {}
+18:45:49.525632 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+18:45:49.525643 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:45:49.525660 [info ]: Started scheduling
+18:45:49.525685 [info ]: Finished scheduling [  0.00s]
+18:45:49.525787 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "chinook", schema: "chinook", table: "Invoice" }) and interval: None
+18:45:49.526554 [info ]: Started building task graph
+18:45:49.526567 [info ]: Finished building task graph [  0.00s]
+18:45:49.533191 [info ]: Started scheduling
+18:45:49.533216 [info ]: Finished scheduling [  0.00s]
+18:45:49.533343 [info ]: suggestion: Run 'dbt deps' to see the latest dbt v2 compatible packages. For compatibility errors, try the autofix script: https://github.com/dbt-labs/dbt-autofix. Upgrading to dbt v2 requires updates to your project -- work with your team and follow our upgrade guide: https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2
+18:45:49.533343 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings and 5 errors for target 'dev' [312ms]
+18:45:49.533385 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [316ms]
+18:45:49.534610 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:45:50.713633Z | 529c5c45-248f-45ec-827c-7ebb3111626f ====================
+18:45:50.713694 [info ]: Started loading project
+18:45:50.714008 [info ]: Loading profiles.yml
+18:45:50.715942 [info ]: Finished loading project [  0.00s]
+18:45:50.730864 [info ]: Cached model count updated: 2 models (estimate)
+18:45:50.730891 [info ]: Cached model count updated: 2 models (accurate)
+18:45:50.730917 [info ]: Started scheduling
+18:45:50.730959 [info ]: Finished scheduling [  0.00s]
+18:45:50.730971 [debug]: Compilation - 1 nodes selected: {"model.chinook.stg_invoice"}
+18:45:50.731656 [info ]: Started building task graph
+18:45:50.731699 [info ]: Finished building task graph [  0.00s]
+18:45:50.737306 [info ]: Started rendering (1 nodes)
+18:45:50.737318 [info ]: Started model main.stg_invoice
+18:45:50.737325 [debug]: Started rendering model main.stg_invoice
+18:45:50.737977 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:45:50.738054 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:45:50.738063 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:50.738076 [info ]: Started analyzing (1 nodes)
+18:45:50.738080 [debug]: Started analyzing model main.stg_invoice
+18:45:50.738222 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:45:50.738228 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:50.738231 [info ]:  Succeeded model main.stg_invoice (table) [1 of 1 in 0.00s]
+18:45:50.739682 [info ]: Started scheduling
+18:45:50.739701 [info ]: Finished scheduling [  0.00s]
+18:45:50.739765 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [26ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+18:45:50.739811 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:45:51.147324Z | 19c2a2b6-5148-401e-9aa0-e8ba976a4051 ====================
+18:45:51.147363 [info ]: Started loading project
+18:45:51.147555 [info ]: Loading profiles.yml
+18:45:51.149093 [info ]: Finished loading project [  0.00s]
+18:45:51.160609 [info ]: Cached model count updated: 2 models (estimate)
+18:45:51.160629 [info ]: Cached model count updated: 2 models (accurate)
+18:45:51.160651 [info ]: Started scheduling
+18:45:51.160687 [info ]: Finished scheduling [  0.00s]
+18:45:51.160696 [debug]: Compilation - 0 nodes selected: {}
+18:45:51.160731 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.chinook.stg_invoice_line' does not match any enabled nodes
+18:45:51.160743 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:45:51.161273 [info ]: Started building task graph
+18:45:51.161284 [info ]: Finished building task graph [  0.00s]
+18:45:51.166624 [info ]: Started scheduling
+18:45:51.166645 [info ]: Finished scheduling [  0.00s]
+18:45:51.166696 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [19ms]
+18:45:51.166731 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:45:52.349301Z | 0ac8d47a-af18-4c5b-901b-cc8c484fe5c7 ====================
+18:45:52.349355 [info ]: Started loading project
+18:45:52.349656 [info ]: Loading profiles.yml
+18:45:52.351531 [info ]: Finished loading project [  0.00s]
+18:45:52.366877 [info ]: Cached model count updated: 2 models (estimate)
+18:45:52.366906 [info ]: Cached model count updated: 2 models (accurate)
+18:45:52.366935 [info ]: Started scheduling
+18:45:52.366984 [info ]: Finished scheduling [  0.00s]
+18:45:52.366997 [debug]: Compilation - 1 nodes selected: {"model.chinook.stg_invoice"}
+18:45:52.367674 [info ]: Started building task graph
+18:45:52.367705 [info ]: Finished building task graph [  0.00s]
+18:45:52.372298 [info ]: Started rendering (1 nodes)
+18:45:52.372313 [info ]: Started model main.stg_invoice
+18:45:52.372326 [debug]: Started rendering model main.stg_invoice
+18:45:52.372543 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:45:52.372613 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:45:52.372626 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:52.372640 [info ]: Started analyzing (1 nodes)
+18:45:52.372646 [debug]: Started analyzing model main.stg_invoice
+18:45:52.372823 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:45:52.372831 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:52.372835 [info ]:  Succeeded model main.stg_invoice (table) [1 of 1 in 0.00s]
+18:45:52.374744 [info ]: Started scheduling
+18:45:52.374769 [info ]: Finished scheduling [  0.00s]
+18:45:52.374826 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [25ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+18:45:52.374869 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:45:52.656730Z | 0f8db5b5-c65b-4920-baaa-f72fe25259bf ====================
+18:45:52.656776 [info ]: Started loading project
+18:45:52.657080 [info ]: Loading profiles.yml
+18:45:52.658733 [info ]: Finished loading project [  0.00s]
+18:45:52.669640 [info ]: Cached model count updated: 2 models (estimate)
+18:45:52.669664 [info ]: Cached model count updated: 2 models (accurate)
+18:45:52.669707 [info ]: Started scheduling
+18:45:52.669760 [info ]: Finished scheduling [  0.00s]
+18:45:52.669770 [debug]: Compilation - 0 nodes selected: {}
+18:45:52.669791 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.chinook.stg_invoice_line' does not match any enabled nodes
+18:45:52.669809 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:45:52.670601 [info ]: Started building task graph
+18:45:52.670619 [info ]: Finished building task graph [  0.00s]
+18:45:52.676247 [info ]: Started scheduling
+18:45:52.676268 [info ]: Finished scheduling [  0.00s]
+18:45:52.676320 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [19ms]
+18:45:52.676357 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:45:53.860716Z | cec14d41-1bef-47b7-a457-30fd47f77f9e ====================
+18:45:53.860754 [info ]: Started loading project
+18:45:53.860983 [info ]: Loading profiles.yml
+18:45:53.862669 [info ]: Finished loading project [  0.00s]
+18:45:53.874830 [info ]: Cached model count updated: 2 models (estimate)
+18:45:53.874854 [info ]: Cached model count updated: 2 models (accurate)
+18:45:53.874880 [info ]: Started scheduling
+18:45:53.874923 [info ]: Finished scheduling [  0.00s]
+18:45:53.874934 [debug]: Compilation - 1 nodes selected: {"model.chinook.stg_invoice"}
+18:45:53.875528 [info ]: Started building task graph
+18:45:53.875557 [info ]: Finished building task graph [  0.00s]
+18:45:53.879586 [info ]: Started rendering (1 nodes)
+18:45:53.879603 [info ]: Started model main.stg_invoice
+18:45:53.879614 [debug]: Started rendering model main.stg_invoice
+18:45:53.879802 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:45:53.879862 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:45:53.879873 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:53.879886 [info ]: Started analyzing (1 nodes)
+18:45:53.879893 [debug]: Started analyzing model main.stg_invoice
+18:45:53.880070 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:45:53.880077 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:53.880080 [info ]:  Succeeded model main.stg_invoice (table) [1 of 1 in 0.00s]
+18:45:53.881825 [info ]: Started scheduling
+18:45:53.881852 [info ]: Finished scheduling [  0.00s]
+18:45:53.881907 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [21ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+18:45:53.881953 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:45:55.027524Z | 2794333e-43b2-4877-83c3-87674e159bad ====================
+18:45:55.027574 [info ]: Started loading project
+18:45:55.027819 [info ]: Loading profiles.yml
+18:45:55.031647 [info ]: Started parsing (1 nodes)
+18:45:55.055152 [info ]: Finished loading project [  0.03s]
+18:45:55.055494 [debug]:    Started building model nodes
+18:45:55.055498 [debug]:    Started building model nodes
+18:45:55.055521 [debug]:   Finished [  0.00s] building model nodes
+18:45:55.055523 [debug]:   Finished [  0.00s] building model nodes
+18:45:55.056074 [debug]:    Started resolving data tests
+18:45:55.056101 [debug]:   Finished [  0.00s] resolving data tests
+18:45:55.056217 [debug]:    Started building model nodes
+18:45:55.056218 [debug]:    Started resolving data tests
+18:45:55.056247 [debug]:   Finished [  0.00s] resolving data tests
+18:45:55.056644 [debug]:   Finished [  0.00s] building model nodes
+18:45:55.057041 [debug]:    Started resolving data tests
+18:45:55.057056 [debug]:   Finished [  0.00s] resolving data tests
+18:45:55.057096 [debug]: Finished parsing models/staging/stg_invoice_line.sql [  0.00s]
+18:45:55.057291 [debug]:    Started typechecking macros
+18:45:55.147051 [debug]:   Finished [  0.09s] typechecking macros
+18:45:55.147764 [info ]: Finished parsing [  0.12s] (1 nodes, 0 skipped, 0 errors)
+18:45:55.148743 [info ]: Cached model count updated: 2 models (estimate)
+18:45:55.148755 [info ]: Cached model count updated: 2 models (accurate)
+18:45:55.148776 [info ]: Started scheduling
+18:45:55.148823 [info ]: Finished scheduling [  0.00s]
+18:45:55.148831 [debug]: Compilation - 1 nodes selected: {"model.chinook.stg_invoice_line"}
+18:45:55.149414 [info ]: Started building task graph
+18:45:55.149439 [info ]: Finished building task graph [  0.00s]
+18:45:55.153431 [info ]: Started rendering (1 nodes)
+18:45:55.153444 [info ]: Started model main.stg_invoice_line
+18:45:55.153454 [debug]: Started rendering model main.stg_invoice_line
+18:45:55.154151 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:45:55.154223 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:45:55.154234 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:55.154246 [info ]: Started analyzing (1 nodes)
+18:45:55.154250 [debug]: Started analyzing model main.stg_invoice_line
+18:45:55.155048 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:45:55.155055 [info ]: Finished analyzing [  0.00s] (1 nodes, 0 skipped, 0 errors)
+18:45:55.155059 [info ]:  Succeeded model main.stg_invoice_line (table) [1 of 1 in 0.00s]
+18:45:55.156616 [info ]: Started scheduling
+18:45:55.156658 [info ]: Finished scheduling [  0.00s]
+18:45:55.156981 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [129ms]
+Processed: 1 model
+Summary: 1 total | 1 success
+18:45:55.157040 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:45:55.425270Z | 09a49499-03cf-4923-a044-8ad0a0e86863 ====================
+18:45:55.425326 [info ]: Started loading project
+18:45:55.425572 [info ]: Loading profiles.yml
+18:45:55.427291 [info ]: Finished loading project [  0.00s]
+18:45:55.439836 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [14ms]
+18:45:55.439903 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:45:56.616429Z | 18c8e30f-20e0-4296-9aea-7cf6fa72bc23 ====================
+18:45:56.616469 [info ]: Started loading project
+18:45:56.616694 [info ]: Loading profiles.yml
+18:45:56.618307 [info ]: Finished loading project [  0.00s]
+18:45:56.629724 [info ]: Cached model count updated: 2 models (estimate)
+18:45:56.629744 [info ]: Cached model count updated: 2 models (accurate)
+18:45:56.629767 [info ]: Started scheduling
+18:45:56.629808 [info ]: Finished scheduling [  0.00s]
+18:45:56.629819 [debug]: Compilation - 2 nodes selected: {"model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:45:56.630369 [info ]: Started building task graph
+18:45:56.630398 [info ]: Finished building task graph [  0.00s]
+18:45:56.635194 [info ]: Started rendering (2 nodes)
+18:45:56.635206 [info ]: Started model main.stg_invoice_line
+18:45:56.635214 [debug]: Started rendering model main.stg_invoice_line
+18:45:56.635232 [info ]: Started model main.stg_invoice
+18:45:56.635240 [debug]: Started rendering model main.stg_invoice
+18:45:56.635444 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:45:56.635509 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:45:56.635531 [info ]: Started analyzing (2 nodes)
+18:45:56.635539 [debug]: Started analyzing model main.stg_invoice
+18:45:56.635552 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:45:56.635627 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:45:56.635637 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:45:56.635645 [debug]: Started analyzing model main.stg_invoice_line
+18:45:56.635709 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:45:56.635718 [info ]:  Succeeded model main.stg_invoice (table) [2 of 2 in 0.00s]
+18:45:56.635772 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:45:56.635780 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:45:56.635784 [info ]:  Succeeded model main.stg_invoice_line (table) [1 of 2 in 0.00s]
+18:45:56.637472 [info ]: Started scheduling
+18:45:56.637497 [info ]: Finished scheduling [  0.00s]
+18:45:56.637560 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [21ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+18:45:56.637610 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:46:08.394351Z | e758d53a-fc5f-47ec-9721-59ff10171954 ====================
+18:46:08.394427 [info ]: Started loading project
+18:46:08.394718 [info ]: Loading profiles.yml
+18:46:08.396824 [info ]: Finished loading project [  0.00s]
+18:46:08.410138 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [15ms]
+18:46:08.410195 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:46:09.593527Z | 376f497e-1080-4b2e-a165-d851a2b8cde8 ====================
+18:46:09.593559 [info ]: Started loading project
+18:46:09.593743 [info ]: Loading profiles.yml
+18:46:09.595185 [info ]: Finished loading project [  0.00s]
+18:46:09.608616 [info ]: Cached model count updated: 2 models (estimate)
+18:46:09.608633 [info ]: Cached model count updated: 2 models (accurate)
+18:46:09.608651 [info ]: Started scheduling
+18:46:09.608688 [info ]: Finished scheduling [  0.00s]
+18:46:09.608698 [debug]: Compilation - 2 nodes selected: {"model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:09.609497 [info ]: Started building task graph
+18:46:09.609522 [info ]: Finished building task graph [  0.00s]
+18:46:09.615429 [info ]: Started rendering (2 nodes)
+18:46:09.615445 [info ]: Started model main.stg_invoice_line
+18:46:09.615452 [debug]: Started rendering model main.stg_invoice_line
+18:46:09.615467 [info ]: Started model main.stg_invoice
+18:46:09.615472 [debug]: Started rendering model main.stg_invoice
+18:46:09.616133 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:09.616248 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:09.616269 [info ]: Started analyzing (2 nodes)
+18:46:09.616274 [debug]: Started analyzing model main.stg_invoice_line
+18:46:09.616367 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:09.616535 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:09.616546 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:09.616556 [debug]: Started analyzing model main.stg_invoice
+18:46:09.616626 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:09.616637 [info ]:  Succeeded model main.stg_invoice_line (table) [1 of 2 in 0.00s]
+18:46:09.616694 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:09.616703 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:09.616708 [info ]:  Succeeded model main.stg_invoice (table) [2 of 2 in 0.00s]
+18:46:09.618355 [info ]: Started scheduling
+18:46:09.618381 [info ]: Finished scheduling [  0.00s]
+18:46:09.618434 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [24ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+18:46:09.618471 [info ]: Cached model count updated: 2 models (accurate)
+==================== 2026-11-29T18:46:13.999620Z | f1591ad1-3dff-4064-b469-0a61899be875 ====================
+18:46:13.999651 [info ]: Started loading project
+18:46:13.999849 [info ]: Loading profiles.yml
+18:46:14.001287 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-29T18:46:14.002040Z | c1675f15-17b2-4eaf-8a40-664e77fdd0ec ====================
+18:46:14.002059 [info ]: Started loading project
+18:46:14.002165 [info ]: Loading profiles.yml
+18:46:14.164846 [debug]:    Started loading packages
+18:46:14.166305 [debug]:     Loaded [  0.00s] packages
+18:46:14.166917 [info ]: Finished loading project [  0.16s]
+18:46:14.167058 [info ]: Started parsing (4 nodes)
+18:46:14.191526 [debug]:    Started building model nodes
+18:46:14.191550 [debug]:   Finished [  0.00s] building model nodes
+18:46:14.191632 [debug]:    Started building model nodes
+18:46:14.191641 [debug]:   Finished [  0.00s] building model nodes
+18:46:14.191731 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+18:46:14.192160 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:7:9
+18:46:14.192294 [debug]:    Started resolving data tests
+18:46:14.192298 [debug]:    Started resolving data tests
+18:46:14.192323 [debug]:   Finished [  0.00s] resolving data tests
+18:46:14.192339 [debug]:   Finished [  0.00s] resolving data tests
+18:46:14.192392 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:19:9
+18:46:14.192561 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:10:9
+18:46:14.192787 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:13:9
+18:46:14.192891 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:16:9
+18:46:14.193543 [debug]: Finished parsing models/marts/fct_sales.sql [  0.00s]
+18:46:14.194134 [debug]: Finished parsing models/staging/stg_invoice.sql [  0.00s]
+18:46:14.194831 [debug]:    Started building model nodes
+18:46:14.195764 [debug]:   Finished [  0.00s] building model nodes
+18:46:14.196705 [debug]:    Started resolving data tests
+18:46:14.196806 [debug]:   Finished [  0.00s] resolving data tests
+18:46:14.197000 [debug]: Finished parsing models/staging/stg_invoice_line.sql [  0.00s]
+18:46:14.197681 [debug]:    Started typechecking macros
+18:46:14.356293 [debug]:   Finished [  0.16s] typechecking macros
+18:46:14.356935 [info ]: Finished parsing [  0.19s] (4 nodes, 0 skipped, 0 errors)
+18:46:14.357114 [info ]: Cached model count updated: 3 models (estimate)
+18:46:14.357124 [info ]: Cached model count updated: 3 models (accurate)
+18:46:14.357163 [info ]: Started scheduling
+18:46:14.357184 [info ]: Finished scheduling [  0.00s]
+18:46:14.357191 [debug]: Compilation - 0 nodes selected: {}
+18:46:14.357206 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+18:46:14.357218 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:46:14.357232 [info ]: Started scheduling
+18:46:14.357263 [info ]: Finished scheduling [  0.00s]
+18:46:14.357309 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "chinook", schema: "chinook", table: "InvoiceLine" }) and interval: None
+18:46:14.357316 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "chinook", schema: "chinook", table: "Invoice" }) and interval: None
+18:46:14.357935 [info ]: Started building task graph
+18:46:14.357951 [info ]: Finished building task graph [  0.00s]
+18:46:14.364539 [info ]: Started scheduling
+18:46:14.364566 [info ]: Finished scheduling [  0.00s]
+18:46:14.364640 [info ]: suggestion: Run 'dbt deps' to see the latest dbt v2 compatible packages. For compatibility errors, try the autofix script: https://github.com/dbt-labs/dbt-autofix. Upgrading to dbt v2 requires updates to your project -- work with your team and follow our upgrade guide: https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2
+18:46:14.364640 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings and 5 errors for target 'dev' [362ms]
+18:46:14.364671 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [365ms]
+18:46:14.365453 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:15.543910Z | e5cb623e-bb07-4bc1-9222-42e8b5238b2d ====================
+18:46:15.543967 [info ]: Started loading project
+18:46:15.544270 [info ]: Loading profiles.yml
+18:46:15.546133 [info ]: Finished loading project [  0.00s]
+18:46:15.561062 [info ]: Cached model count updated: 3 models (estimate)
+18:46:15.561094 [info ]: Cached model count updated: 3 models (accurate)
+18:46:15.561124 [info ]: Started scheduling
+18:46:15.561176 [info ]: Finished scheduling [  0.00s]
+18:46:15.561192 [debug]: Compilation - 2 nodes selected: {"model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:15.562098 [info ]: Started building task graph
+18:46:15.562142 [info ]: Finished building task graph [  0.00s]
+18:46:15.566308 [info ]: Started rendering (2 nodes)
+18:46:15.566323 [info ]: Started model main.stg_invoice_line
+18:46:15.566332 [debug]: Started rendering model main.stg_invoice_line
+18:46:15.566354 [info ]: Started model main.stg_invoice
+18:46:15.566361 [debug]: Started rendering model main.stg_invoice
+18:46:15.567269 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:15.567347 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:15.567445 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:15.567465 [info ]: Started analyzing (2 nodes)
+18:46:15.567473 [debug]: Started analyzing model main.stg_invoice
+18:46:15.567488 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:15.567495 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:15.567500 [debug]: Started analyzing model main.stg_invoice_line
+18:46:15.567727 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:15.567736 [info ]:  Succeeded model main.stg_invoice (table) [2 of 2 in 0.00s]
+18:46:15.567749 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:15.567755 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:15.567758 [info ]:  Succeeded model main.stg_invoice_line (table) [1 of 2 in 0.00s]
+18:46:15.569576 [info ]: Started scheduling
+18:46:15.569639 [info ]: Finished scheduling [  0.00s]
+18:46:15.569731 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [25ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+18:46:15.569808 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:16.152205Z | 13074d2a-f916-40bb-bc8a-dc249c142bcb ====================
+18:46:16.152249 [info ]: Started loading project
+18:46:16.152531 [info ]: Loading profiles.yml
+18:46:16.154408 [info ]: Finished loading project [  0.00s]
+18:46:16.166834 [info ]: Cached model count updated: 3 models (estimate)
+18:46:16.166859 [info ]: Cached model count updated: 3 models (accurate)
+18:46:16.166889 [info ]: Started scheduling
+18:46:16.166933 [info ]: Finished scheduling [  0.00s]
+18:46:16.166943 [debug]: Compilation - 0 nodes selected: {}
+18:46:16.166961 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.chinook.fct_sales' does not match any enabled nodes
+18:46:16.166974 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:46:16.167598 [info ]: Started building task graph
+18:46:16.167612 [info ]: Finished building task graph [  0.00s]
+18:46:16.173837 [info ]: Started scheduling
+18:46:16.173866 [info ]: Finished scheduling [  0.00s]
+18:46:16.173921 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [21ms]
+18:46:16.173965 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:17.350715Z | 07254c7c-05b2-4169-8325-e9c6a484be6f ====================
+18:46:17.350781 [info ]: Started loading project
+18:46:17.351109 [info ]: Loading profiles.yml
+18:46:17.353972 [info ]: Finished loading project [  0.00s]
+18:46:17.376993 [info ]: Cached model count updated: 3 models (estimate)
+18:46:17.377029 [info ]: Cached model count updated: 3 models (accurate)
+18:46:17.377065 [info ]: Started scheduling
+18:46:17.377121 [info ]: Finished scheduling [  0.00s]
+18:46:17.377134 [debug]: Compilation - 2 nodes selected: {"model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:17.378212 [info ]: Started building task graph
+18:46:17.378361 [info ]: Finished building task graph [  0.00s]
+18:46:17.385191 [info ]: Started rendering (2 nodes)
+18:46:17.385224 [info ]: Started model main.stg_invoice_line
+18:46:17.385233 [debug]: Started rendering model main.stg_invoice_line
+18:46:17.385256 [info ]: Started model main.stg_invoice
+18:46:17.385263 [debug]: Started rendering model main.stg_invoice
+18:46:17.385613 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:17.385632 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:17.385758 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:17.385799 [info ]: Started analyzing (2 nodes)
+18:46:17.385809 [debug]: Started analyzing model main.stg_invoice
+18:46:17.385894 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:17.385937 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:17.385949 [debug]: Started analyzing model main.stg_invoice_line
+18:46:17.386200 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:17.386213 [info ]:  Succeeded model main.stg_invoice (table) [2 of 2 in 0.00s]
+18:46:17.386248 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:17.386258 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:17.386263 [info ]:  Succeeded model main.stg_invoice_line (table) [1 of 2 in 0.00s]
+18:46:17.388769 [info ]: Started scheduling
+18:46:17.388806 [info ]: Finished scheduling [  0.00s]
+18:46:17.388867 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [38ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+18:46:17.388914 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:17.672740Z | 81ce2d0b-7d87-4dcd-b2d5-8008f959bf58 ====================
+18:46:17.672804 [info ]: Started loading project
+18:46:17.673099 [info ]: Loading profiles.yml
+18:46:17.674991 [info ]: Finished loading project [  0.00s]
+18:46:17.687340 [info ]: Cached model count updated: 3 models (estimate)
+18:46:17.687364 [info ]: Cached model count updated: 3 models (accurate)
+18:46:17.687392 [info ]: Started scheduling
+18:46:17.687459 [info ]: Finished scheduling [  0.00s]
+18:46:17.687472 [debug]: Compilation - 0 nodes selected: {}
+18:46:17.687493 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '+fqn:model.chinook.fct_sales' does not match any enabled nodes
+18:46:17.687518 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:46:17.688246 [info ]: Started building task graph
+18:46:17.688267 [info ]: Finished building task graph [  0.00s]
+18:46:17.694605 [info ]: Started scheduling
+18:46:17.694640 [info ]: Finished scheduling [  0.00s]
+18:46:17.694706 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'dev' [21ms]
+18:46:17.694755 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:18.865709Z | 06bdb2bd-e4a0-4b84-8978-7fd793e7009c ====================
+18:46:18.865761 [info ]: Started loading project
+18:46:18.866020 [info ]: Loading profiles.yml
+18:46:18.867669 [info ]: Finished loading project [  0.00s]
+18:46:18.879734 [info ]: Cached model count updated: 3 models (estimate)
+18:46:18.879763 [info ]: Cached model count updated: 3 models (accurate)
+18:46:18.879798 [info ]: Started scheduling
+18:46:18.879857 [info ]: Finished scheduling [  0.00s]
+18:46:18.879872 [debug]: Compilation - 2 nodes selected: {"model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:18.880624 [info ]: Started building task graph
+18:46:18.880658 [info ]: Finished building task graph [  0.00s]
+18:46:18.884612 [info ]: Started rendering (2 nodes)
+18:46:18.884624 [info ]: Started model main.stg_invoice_line
+18:46:18.884635 [debug]: Started rendering model main.stg_invoice_line
+18:46:18.884654 [info ]: Started model main.stg_invoice
+18:46:18.884660 [debug]: Started rendering model main.stg_invoice
+18:46:18.884853 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:18.884883 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:18.884926 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:18.884947 [info ]: Started analyzing (2 nodes)
+18:46:18.884953 [debug]: Started analyzing model main.stg_invoice
+18:46:18.884967 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:18.884972 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:18.884977 [debug]: Started analyzing model main.stg_invoice_line
+18:46:18.885156 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:18.885167 [info ]:  Succeeded model main.stg_invoice (table) [2 of 2 in 0.00s]
+18:46:18.885181 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:18.885188 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:18.885192 [info ]:  Succeeded model main.stg_invoice_line (table) [1 of 2 in 0.00s]
+18:46:18.887086 [info ]: Started scheduling
+18:46:18.887119 [info ]: Finished scheduling [  0.00s]
+18:46:18.887188 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [21ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+18:46:18.887237 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:19.947296Z | 679ad8f4-4797-42fc-81e6-8ca27d58db52 ====================
+18:46:19.947335 [info ]: Started loading project
+18:46:19.947542 [info ]: Loading profiles.yml
+18:46:19.950280 [info ]: Started parsing (1 nodes)
+18:46:19.972865 [info ]: Finished loading project [  0.03s]
+18:46:19.973211 [debug]:    Started building model nodes
+18:46:19.973226 [debug]:   Finished [  0.00s] building model nodes
+18:46:19.973235 [debug]:    Started building model nodes
+18:46:19.973248 [debug]:   Finished [  0.00s] building model nodes
+18:46:19.973738 [debug]:    Started building model nodes
+18:46:19.974149 [debug]:    Started resolving data tests
+18:46:19.974167 [debug]:    Started resolving data tests
+18:46:19.974174 [debug]:   Finished [  0.00s] resolving data tests
+18:46:19.974189 [debug]:   Finished [  0.00s] resolving data tests
+18:46:19.974269 [debug]:   Finished [  0.00s] building model nodes
+18:46:19.974685 [debug]:    Started resolving data tests
+18:46:19.974704 [debug]:   Finished [  0.00s] resolving data tests
+18:46:19.974766 [debug]: Finished parsing models/marts/fct_sales.sql [  0.00s]
+18:46:19.975122 [debug]:    Started typechecking macros
+18:46:20.066696 [debug]:   Finished [  0.09s] typechecking macros
+18:46:20.067337 [info ]: Finished parsing [  0.12s] (1 nodes, 0 skipped, 0 errors)
+18:46:20.068301 [info ]: Cached model count updated: 3 models (estimate)
+18:46:20.068312 [info ]: Cached model count updated: 3 models (accurate)
+18:46:20.068333 [info ]: Started scheduling
+18:46:20.068388 [info ]: Finished scheduling [  0.00s]
+18:46:20.068397 [debug]: Compilation - 3 nodes selected: {"model.chinook.fct_sales", "model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:20.068995 [info ]: Started building task graph
+18:46:20.069030 [info ]: Finished building task graph [  0.00s]
+18:46:20.072896 [info ]: Started rendering (3 nodes)
+18:46:20.072907 [info ]: Started model main.fct_sales
+18:46:20.072915 [debug]: Started rendering model main.fct_sales
+18:46:20.072933 [info ]: Started model main.stg_invoice_line
+18:46:20.072939 [debug]: Started rendering model main.stg_invoice_line
+18:46:20.072945 [info ]: Started model main.stg_invoice
+18:46:20.072949 [debug]: Started rendering model main.stg_invoice
+18:46:20.073163 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:20.073211 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:20.073218 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:20.073235 [info ]: Started analyzing (3 nodes)
+18:46:20.073240 [debug]: Started analyzing model main.stg_invoice_line
+18:46:20.073255 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:20.073263 [debug]: Started analyzing model main.stg_invoice
+18:46:20.073479 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:20.073488 [info ]:  Succeeded model main.stg_invoice (table) [3 of 3 in 0.00s]
+18:46:20.073501 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:20.073505 [info ]:  Succeeded model main.stg_invoice_line (table) [2 of 3 in 0.00s]
+18:46:20.073798 [debug]: Compiled SQL for node model.chinook.fct_sales at target/.lsp/compiled/chinook/models/marts/fct_sales.sql
+18:46:20.073857 [debug]: Finished rendering [  0.00s] model main.fct_sales [success]
+18:46:20.073866 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:20.073873 [debug]: Started analyzing model main.fct_sales
+18:46:20.076521 [debug]: Finished analyzing [  0.00s] model main.fct_sales [success]
+18:46:20.076530 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:20.076533 [info ]:  Succeeded model main.fct_sales (table) [1 of 3 in 0.00s]
+18:46:20.078029 [info ]: Started scheduling
+18:46:20.078072 [info ]: Finished scheduling [  0.00s]
+18:46:20.078394 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [131ms]
+Processed: 3 models
+Summary: 3 total | 3 success
+18:46:20.078480 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:20.361571Z | 9be01c8a-9660-4b8d-b3b1-1a084a6db9ef ====================
+18:46:20.361627 [info ]: Started loading project
+18:46:20.361886 [info ]: Loading profiles.yml
+18:46:20.363832 [info ]: Finished loading project [  0.00s]
+18:46:20.378593 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [17ms]
+18:46:20.378668 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:21.554081Z | 490a0c43-9f20-4dd4-8732-c1eb97af88c1 ====================
+18:46:21.554114 [info ]: Started loading project
+18:46:21.554299 [info ]: Loading profiles.yml
+18:46:21.555855 [info ]: Finished loading project [  0.00s]
+18:46:21.566588 [info ]: Cached model count updated: 3 models (estimate)
+18:46:21.566603 [info ]: Cached model count updated: 3 models (accurate)
+18:46:21.566626 [info ]: Started scheduling
+18:46:21.566674 [info ]: Finished scheduling [  0.00s]
+18:46:21.566684 [debug]: Compilation - 3 nodes selected: {"model.chinook.fct_sales", "model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:21.567203 [info ]: Started building task graph
+18:46:21.567234 [info ]: Finished building task graph [  0.00s]
+18:46:21.571967 [info ]: Started rendering (3 nodes)
+18:46:21.571978 [info ]: Started model main.fct_sales
+18:46:21.571986 [debug]: Started rendering model main.fct_sales
+18:46:21.572002 [info ]: Started model main.stg_invoice_line
+18:46:21.572008 [debug]: Started rendering model main.stg_invoice_line
+18:46:21.572014 [info ]: Started model main.stg_invoice
+18:46:21.572018 [debug]: Started rendering model main.stg_invoice
+18:46:21.572195 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:21.572245 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:21.572247 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:21.572262 [info ]: Started analyzing (3 nodes)
+18:46:21.572267 [debug]: Started analyzing model main.stg_invoice_line
+18:46:21.572284 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:21.572294 [debug]: Started analyzing model main.stg_invoice
+18:46:21.572295 [debug]: Compiled SQL for node model.chinook.fct_sales at target/.lsp/compiled/chinook/models/marts/fct_sales.sql
+18:46:21.572362 [debug]: Finished rendering [  0.00s] model main.fct_sales [success]
+18:46:21.572372 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:21.572381 [debug]: Started analyzing model main.fct_sales
+18:46:21.572420 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:21.572429 [info ]:  Succeeded model main.stg_invoice (table) [3 of 3 in 0.00s]
+18:46:21.572441 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:21.572445 [info ]:  Succeeded model main.stg_invoice_line (table) [2 of 3 in 0.00s]
+18:46:21.572898 [debug]: Finished analyzing [  0.00s] model main.fct_sales [success]
+18:46:21.572905 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:21.572909 [info ]:  Succeeded model main.fct_sales (table) [1 of 3 in 0.00s]
+18:46:21.574357 [info ]: Started scheduling
+18:46:21.574380 [info ]: Finished scheduling [  0.00s]
+18:46:21.574446 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [20ms]
+Processed: 3 models
+Summary: 3 total | 3 success
+18:46:21.574495 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:22.152971Z | 07cd1eaf-fb3a-45c4-b0ab-0e870425aa93 ====================
+18:46:22.153102 [info ]: Started loading project
+18:46:22.153405 [info ]: Loading profiles.yml
+18:46:22.155041 [info ]: Finished loading project [  0.00s]
+18:46:22.167652 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [14ms]
+18:46:22.167699 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:23.349918Z | 2a210a9c-b4a2-473b-b5fe-40fdd3543552 ====================
+18:46:23.349977 [info ]: Started loading project
+18:46:23.350289 [info ]: Loading profiles.yml
+18:46:23.352564 [info ]: Finished loading project [  0.00s]
+18:46:23.367371 [info ]: Cached model count updated: 3 models (estimate)
+18:46:23.367394 [info ]: Cached model count updated: 3 models (accurate)
+18:46:23.367423 [info ]: Started scheduling
+18:46:23.367480 [info ]: Finished scheduling [  0.00s]
+18:46:23.367492 [debug]: Compilation - 3 nodes selected: {"model.chinook.fct_sales", "model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:23.368149 [info ]: Started building task graph
+18:46:23.368189 [info ]: Finished building task graph [  0.00s]
+18:46:23.372790 [info ]: Started rendering (3 nodes)
+18:46:23.372805 [info ]: Started model main.fct_sales
+18:46:23.372815 [debug]: Started rendering model main.fct_sales
+18:46:23.372839 [info ]: Started model main.stg_invoice_line
+18:46:23.372849 [debug]: Started rendering model main.stg_invoice_line
+18:46:23.372857 [info ]: Started model main.stg_invoice
+18:46:23.372862 [debug]: Started rendering model main.stg_invoice
+18:46:23.373048 [debug]: Compiled SQL for node model.chinook.fct_sales at target/.lsp/compiled/chinook/models/marts/fct_sales.sql
+18:46:23.373072 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:23.373092 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:23.373153 [debug]: Finished rendering [  0.00s] model main.fct_sales [success]
+18:46:23.373176 [info ]: Started analyzing (3 nodes)
+18:46:23.373183 [debug]: Started analyzing model main.fct_sales
+18:46:23.373203 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:23.373212 [debug]: Started analyzing model main.stg_invoice
+18:46:23.373230 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:23.373234 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:23.373240 [debug]: Started analyzing model main.stg_invoice_line
+18:46:23.373426 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:23.373441 [info ]:  Succeeded model main.stg_invoice (table) [3 of 3 in 0.00s]
+18:46:23.373473 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:23.373480 [info ]:  Succeeded model main.stg_invoice_line (table) [2 of 3 in 0.00s]
+18:46:23.373899 [debug]: Finished analyzing [  0.00s] model main.fct_sales [success]
+18:46:23.373908 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:23.373912 [info ]:  Succeeded model main.fct_sales (table) [1 of 3 in 0.00s]
+18:46:23.375907 [info ]: Started scheduling
+18:46:23.375947 [info ]: Finished scheduling [  0.00s]
+18:46:23.376011 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [26ms]
+Processed: 3 models
+Summary: 3 total | 3 success
+18:46:23.376062 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:39.309501Z | 11912686-07d8-468d-b057-388541056fa4 ====================
+18:46:39.309586 [info ]: Started loading project
+18:46:39.309899 [info ]: Loading profiles.yml
+18:46:39.312182 [info ]: Finished loading project [  0.00s]
+==================== 2026-11-29T18:46:39.313048Z | 77e8699f-4dcf-4c3b-93b8-a841fedd72a3 ====================
+18:46:39.313079 [info ]: Started loading project
+18:46:39.313238 [info ]: Loading profiles.yml
+18:46:39.472543 [debug]:    Started loading packages
+18:46:39.473163 [debug]:     Loaded [  0.00s] packages
+18:46:39.473734 [info ]: Finished loading project [  0.16s]
+18:46:39.473875 [info ]: Started parsing (5 nodes)
+18:46:39.494439 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+18:46:39.494715 [debug]:    Started building model nodes
+18:46:39.494716 [debug]:    Started building model nodes
+18:46:39.494733 [debug]:   Finished [  0.00s] building model nodes
+18:46:39.494732 [debug]:   Finished [  0.00s] building model nodes
+18:46:39.495625 [debug]:    Started resolving data tests
+18:46:39.495627 [debug]:    Started resolving data tests
+18:46:39.495658 [debug]:   Finished [  0.00s] resolving data tests
+18:46:39.495659 [debug]:   Finished [  0.00s] resolving data tests
+18:46:39.497791 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+18:46:39.498214 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:7:9
+18:46:39.498422 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:19:9
+18:46:39.498536 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:10:9
+18:46:39.498647 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:13:9
+18:46:39.498749 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:16:9
+18:46:39.500072 [debug]: Finished parsing models/marts/fct_sales.sql [  0.00s]
+18:46:39.500567 [debug]: Finished parsing models/staging/stg_invoice.sql [  0.00s]
+18:46:39.500988 [debug]:    Started building model nodes
+18:46:39.501814 [debug]:   Finished [  0.00s] building model nodes
+18:46:39.502236 [debug]:    Started resolving data tests
+18:46:39.502258 [debug]:   Finished [  0.00s] resolving data tests
+18:46:39.502327 [debug]: Finished parsing models/staging/stg_invoice_line.sql [  0.00s]
+18:46:39.502734 [debug]:    Started typechecking macros
+18:46:39.607621 [debug]:   Finished [  0.10s] typechecking macros
+18:46:39.608311 [info ]: Finished parsing [  0.13s] (5 nodes, 0 skipped, 0 errors)
+18:46:39.608506 [info ]: Cached model count updated: 3 models (estimate)
+18:46:39.608519 [info ]: Cached model count updated: 3 models (accurate)
+18:46:39.608551 [info ]: Started scheduling
+18:46:39.608577 [info ]: Finished scheduling [  0.00s]
+18:46:39.608584 [debug]: Compilation - 0 nodes selected: {}
+18:46:39.608603 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+18:46:39.608617 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:46:39.608633 [info ]: Started scheduling
+18:46:39.608676 [info ]: Finished scheduling [  0.00s]
+18:46:39.608729 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "chinook", schema: "chinook", table: "Invoice" }) and interval: None
+18:46:39.608737 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "chinook", schema: "chinook", table: "InvoiceLine" }) and interval: None
+18:46:39.609363 [info ]: Started building task graph
+18:46:39.609376 [info ]: Finished building task graph [  0.00s]
+18:46:39.616820 [info ]: Started scheduling
+18:46:39.616861 [info ]: Finished scheduling [  0.00s]
+18:46:39.616947 [info ]: suggestion: Run 'dbt deps' to see the latest dbt v2 compatible packages. For compatibility errors, try the autofix script: https://github.com/dbt-labs/dbt-autofix. Upgrading to dbt v2 requires updates to your project -- work with your team and follow our upgrade guide: https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2
+18:46:39.616947 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings and 5 errors for target 'dev' [303ms]
+18:46:39.616982 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [307ms]
+18:46:39.617769 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:40.804206Z | 7b7e47d6-527b-46cd-9dcd-95a497ed0fed ====================
+18:46:40.804272 [info ]: Started loading project
+18:46:40.804587 [info ]: Loading profiles.yml
+18:46:40.806587 [info ]: Finished loading project [  0.00s]
+18:46:40.822274 [info ]: Cached model count updated: 3 models (estimate)
+18:46:40.822319 [info ]: Cached model count updated: 3 models (accurate)
+18:46:40.822361 [info ]: Started scheduling
+18:46:40.822436 [info ]: Finished scheduling [  0.00s]
+18:46:40.822452 [debug]: Compilation - 3 nodes selected: {"model.chinook.fct_sales", "model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:40.823348 [info ]: Started building task graph
+18:46:40.823416 [info ]: Finished building task graph [  0.00s]
+18:46:40.827937 [info ]: Started rendering (3 nodes)
+18:46:40.827951 [info ]: Started model main.fct_sales
+18:46:40.827961 [debug]: Started rendering model main.fct_sales
+18:46:40.827981 [info ]: Started model main.stg_invoice_line
+18:46:40.827989 [debug]: Started rendering model main.stg_invoice_line
+18:46:40.827996 [info ]: Started model main.stg_invoice
+18:46:40.828001 [debug]: Started rendering model main.stg_invoice
+18:46:40.829048 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:40.829063 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:40.829066 [debug]: Compiled SQL for node model.chinook.fct_sales at target/.lsp/compiled/chinook/models/marts/fct_sales.sql
+18:46:40.829151 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:40.829174 [info ]: Started analyzing (3 nodes)
+18:46:40.829182 [debug]: Started analyzing model main.stg_invoice
+18:46:40.829195 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:40.829204 [debug]: Started analyzing model main.stg_invoice_line
+18:46:40.829214 [debug]: Finished rendering [  0.00s] model main.fct_sales [success]
+18:46:40.829218 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:40.829224 [debug]: Started analyzing model main.fct_sales
+18:46:40.829421 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:40.829435 [info ]:  Succeeded model main.stg_invoice (table) [3 of 3 in 0.00s]
+18:46:40.829450 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:40.829455 [info ]:  Succeeded model main.stg_invoice_line (table) [2 of 3 in 0.00s]
+18:46:40.829859 [debug]: Finished analyzing [  0.00s] model main.fct_sales [success]
+18:46:40.829870 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:40.829875 [info ]:  Succeeded model main.fct_sales (table) [1 of 3 in 0.00s]
+18:46:40.831922 [info ]: Started scheduling
+18:46:40.831948 [info ]: Finished scheduling [  0.00s]
+18:46:40.832026 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [27ms]
+Processed: 3 models
+Summary: 3 total | 3 success
+18:46:40.832079 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:52.236913Z | a1a99f40-c3c6-4724-91e2-733740ea0fd4 ====================
+18:46:52.236982 [info ]: Started loading project
+18:46:52.237277 [info ]: Loading profiles.yml
+18:46:52.241321 [info ]: Started parsing (3 nodes)
+18:46:52.265814 [info ]: Finished loading project [  0.03s]
+18:46:52.266074 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+18:46:52.266141 [debug]:    Started building model nodes
+18:46:52.266152 [debug]:    Started building model nodes
+18:46:52.266154 [debug]:   Finished [  0.00s] building model nodes
+18:46:52.266169 [debug]:   Finished [  0.00s] building model nodes
+18:46:52.267007 [debug]:    Started resolving data tests
+18:46:52.267010 [debug]:    Started resolving data tests
+18:46:52.267036 [debug]:   Finished [  0.00s] resolving data tests
+18:46:52.267040 [debug]:   Finished [  0.00s] resolving data tests
+18:46:52.267907 [debug]: Finished parsing models/staging/stg_invoice.sql [  0.00s]
+18:46:52.268293 [debug]:    Started building model nodes
+18:46:52.268897 [debug]:   Finished [  0.00s] building model nodes
+18:46:52.269236 [debug]:    Started resolving data tests
+18:46:52.269249 [debug]:   Finished [  0.00s] resolving data tests
+18:46:52.269290 [debug]: Finished parsing models/staging/stg_invoice_line.sql [  0.00s]
+18:46:52.269520 [debug]:    Started typechecking macros
+18:46:52.361007 [debug]:   Finished [  0.09s] typechecking macros
+18:46:52.362026 [info ]: Finished parsing [  0.12s] (3 nodes, 0 skipped, 0 errors)
+18:46:52.363420 [info ]: Cached model count updated: 3 models (estimate)
+18:46:52.363436 [info ]: Cached model count updated: 3 models (accurate)
+18:46:52.363467 [info ]: Started scheduling
+18:46:52.363545 [info ]: Finished scheduling [  0.00s]
+18:46:52.363554 [debug]: Compilation - 2 nodes selected: {"model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:52.364277 [info ]: Started building task graph
+18:46:52.364317 [info ]: Finished building task graph [  0.00s]
+18:46:52.369709 [info ]: Started rendering (2 nodes)
+18:46:52.369724 [info ]: Started model main.stg_invoice_line
+18:46:52.369734 [debug]: Started rendering model main.stg_invoice_line
+18:46:52.369759 [info ]: Started model main.stg_invoice
+18:46:52.369764 [debug]: Started rendering model main.stg_invoice
+18:46:52.370749 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:52.370768 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:52.370846 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:52.370880 [info ]: Started analyzing (2 nodes)
+18:46:52.370887 [debug]: Started analyzing model main.stg_invoice_line
+18:46:52.370899 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:52.370907 [info ]: Finished rendering [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:52.370912 [debug]: Started analyzing model main.stg_invoice
+18:46:52.371109 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:52.371116 [info ]:  Succeeded model main.stg_invoice (table) [2 of 2 in 0.00s]
+18:46:52.371129 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:52.371135 [info ]: Finished analyzing [  0.00s] (2 nodes, 0 skipped, 0 errors)
+18:46:52.371138 [info ]:  Succeeded model main.stg_invoice_line (table) [1 of 2 in 0.00s]
+18:46:52.373393 [info ]: Started scheduling
+18:46:52.373421 [info ]: Finished scheduling [  0.00s]
+18:46:52.373763 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [136ms]
+Processed: 2 models
+Summary: 2 total | 2 success
+18:46:52.373811 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:46:53.568006Z | 3d00e8fb-17b1-47ad-82b4-9ba4728360cf ====================
+18:46:53.568069 [info ]: Started loading project
+18:46:53.568330 [info ]: Loading profiles.yml
+18:46:53.570240 [info ]: Finished loading project [  0.00s]
+18:46:53.581340 [info ]: Cached model count updated: 3 models (estimate)
+18:46:53.581353 [info ]: Cached model count updated: 3 models (accurate)
+18:46:53.581377 [info ]: Started scheduling
+18:46:53.581430 [info ]: Finished scheduling [  0.00s]
+18:46:53.581441 [debug]: Compilation - 3 nodes selected: {"model.chinook.fct_sales", "model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:46:53.582025 [info ]: Started building task graph
+18:46:53.582061 [info ]: Finished building task graph [  0.00s]
+18:46:53.586351 [info ]: Started rendering (3 nodes)
+18:46:53.586374 [info ]: Started model main.fct_sales
+18:46:53.586397 [debug]: Started rendering model main.fct_sales
+18:46:53.586432 [info ]: Started model main.stg_invoice_line
+18:46:53.586438 [debug]: Started rendering model main.stg_invoice_line
+18:46:53.586444 [info ]: Started model main.stg_invoice
+18:46:53.586448 [debug]: Started rendering model main.stg_invoice
+18:46:53.586921 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:46:53.586921 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:46:53.586994 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:46:53.587014 [info ]: Started analyzing (3 nodes)
+18:46:53.587023 [debug]: Started analyzing model main.stg_invoice
+18:46:53.587039 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:46:53.587050 [debug]: Started analyzing model main.stg_invoice_line
+18:46:53.587053 [debug]: Compiled SQL for node model.chinook.fct_sales at target/.lsp/compiled/chinook/models/marts/fct_sales.sql
+18:46:53.587112 [debug]: Finished rendering [  0.00s] model main.fct_sales [success]
+18:46:53.587121 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:53.587128 [debug]: Started analyzing model main.fct_sales
+18:46:53.587209 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:46:53.587222 [info ]:  Succeeded model main.stg_invoice (table) [3 of 3 in 0.00s]
+18:46:53.587240 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:46:53.587246 [info ]:  Succeeded model main.stg_invoice_line (table) [2 of 3 in 0.00s]
+18:46:53.588013 [debug]: Finished analyzing [  0.00s] model main.fct_sales [success]
+18:46:53.588023 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:46:53.588027 [info ]:  Succeeded model main.fct_sales (table) [1 of 3 in 0.00s]
+18:46:53.589670 [info ]: Started scheduling
+18:46:53.589699 [info ]: Finished scheduling [  0.00s]
+18:46:53.589772 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [21ms]
+Processed: 3 models
+Summary: 3 total | 3 success
+18:46:53.589830 [info ]: Cached model count updated: 3 models (accurate)
+18:47:12.543857 [debug]: Ignoring unsupported LSP notification
+18:47:16.770044 [debug]: Ignoring unsupported LSP notification
+==================== 2026-11-29T18:49:35.977328Z | 528745a9-6121-45ef-93cb-3feda30c9352 ====================
+18:49:35.977426 [info ]: Started loading project
+18:49:35.977731 [info ]: Loading profiles.yml
+18:49:35.983215 [info ]: Started parsing (4 nodes)
+18:49:36.013514 [info ]: Finished loading project [  0.04s]
+18:49:36.013833 [debug]:    Started building model nodes
+18:49:36.013845 [debug]:    Started building model nodes
+18:49:36.013846 [debug]:   Finished [  0.00s] building model nodes
+18:49:36.013860 [debug]:   Finished [  0.00s] building model nodes
+18:49:36.014124 [debug]: Finished parsing models/staging/schema.yml [  0.00s]
+18:49:36.014320 [debug]: Finished parsing models/staging/sources.yml [  0.00s]
+18:49:36.014627 [debug]:    Started resolving data tests
+18:49:36.014652 [debug]:   Finished [  0.00s] resolving data tests
+18:49:36.014653 [debug]:    Started resolving data tests
+18:49:36.014671 [debug]:   Finished [  0.00s] resolving data tests
+18:49:36.014752 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:7:9
+18:49:36.014929 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:19:9
+18:49:36.015264 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:10:9
+18:49:36.015388 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:13:9
+18:49:36.015502 [error]: [UnusedConfigKey (dbt1060)]: Ignored unexpected key `"meta"`. YAML path: `meta`.
+  --> models/staging/sources.yml:16:9
+18:49:36.016273 [debug]: Finished parsing models/staging/stg_invoice.sql [  0.00s]
+18:49:36.016731 [debug]:    Started building model nodes
+18:49:36.017287 [debug]:   Finished [  0.00s] building model nodes
+18:49:36.017630 [debug]:    Started resolving data tests
+18:49:36.017646 [debug]:   Finished [  0.00s] resolving data tests
+18:49:36.017693 [debug]: Finished parsing models/staging/stg_invoice_line.sql [  0.00s]
+18:49:36.017912 [debug]:    Started typechecking macros
+18:49:36.107885 [debug]:   Finished [  0.09s] typechecking macros
+18:49:36.108537 [info ]: Finished parsing [  0.13s] (4 nodes, 0 skipped, 0 errors)
+18:49:36.109603 [info ]: Cached model count updated: 3 models (estimate)
+18:49:36.109614 [info ]: Cached model count updated: 3 models (accurate)
+18:49:36.109638 [info ]: Started scheduling
+18:49:36.109662 [info ]: Finished scheduling [  0.00s]
+18:49:36.109668 [debug]: Compilation - 0 nodes selected: {}
+18:49:36.109687 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+18:49:36.109699 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+18:49:36.110302 [info ]: Started building task graph
+18:49:36.110314 [info ]: Finished building task graph [  0.00s]
+18:49:36.130388 [info ]: Started scheduling
+18:49:36.130460 [info ]: Finished scheduling [  0.00s]
+18:49:36.130757 [info ]: suggestion: Run 'dbt deps' to see the latest dbt v2 compatible packages. For compatibility errors, try the autofix script: https://github.com/dbt-labs/dbt-autofix. Upgrading to dbt v2 requires updates to your project -- work with your team and follow our upgrade guide: https://docs.getdbt.com/docs/dbt-versions/dbt-upgrade/upgrading-to-v2
+18:49:36.130757 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings and 5 errors for target 'dev' [153ms]
+18:49:36.131487 [info ]: Cached model count updated: 3 models (accurate)
+==================== 2026-11-29T18:49:37.322182Z | bf052fee-3a29-48ef-8967-06f7d67b3ba2 ====================
+18:49:37.322250 [info ]: Started loading project
+18:49:37.322544 [info ]: Loading profiles.yml
+18:49:37.325013 [info ]: Finished loading project [  0.00s]
+18:49:37.340118 [info ]: Cached model count updated: 3 models (estimate)
+18:49:37.340159 [info ]: Cached model count updated: 3 models (accurate)
+18:49:37.340200 [info ]: Started scheduling
+18:49:37.340280 [info ]: Finished scheduling [  0.00s]
+18:49:37.340296 [debug]: Compilation - 3 nodes selected: {"model.chinook.fct_sales", "model.chinook.stg_invoice", "model.chinook.stg_invoice_line"}
+18:49:37.341172 [info ]: Started building task graph
+18:49:37.341239 [info ]: Finished building task graph [  0.00s]
+18:49:37.346309 [info ]: Started rendering (3 nodes)
+18:49:37.346328 [info ]: Started model main.fct_sales
+18:49:37.346340 [debug]: Started rendering model main.fct_sales
+18:49:37.346367 [info ]: Started model main.stg_invoice_line
+18:49:37.346374 [debug]: Started rendering model main.stg_invoice_line
+18:49:37.346381 [info ]: Started model main.stg_invoice
+18:49:37.346386 [debug]: Started rendering model main.stg_invoice
+18:49:37.347174 [debug]: Compiled SQL for node model.chinook.fct_sales at target/.lsp/compiled/chinook/models/marts/fct_sales.sql
+18:49:37.347249 [debug]: Finished rendering [  0.00s] model main.fct_sales [success]
+18:49:37.347271 [info ]: Started analyzing (3 nodes)
+18:49:37.347276 [debug]: Started analyzing model main.fct_sales
+18:49:37.347594 [debug]: Compiled SQL for node model.chinook.stg_invoice_line at target/.lsp/compiled/chinook/models/staging/stg_invoice_line.sql
+18:49:37.347598 [debug]: Compiled SQL for node model.chinook.stg_invoice at target/.lsp/compiled/chinook/models/staging/stg_invoice.sql
+18:49:37.347659 [debug]: Finished rendering [  0.00s] model main.stg_invoice_line [success]
+18:49:37.347676 [debug]: Started analyzing model main.stg_invoice_line
+18:49:37.347693 [debug]: Finished rendering [  0.00s] model main.stg_invoice [success]
+18:49:37.347701 [info ]: Finished rendering [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:49:37.347708 [debug]: Started analyzing model main.stg_invoice
+18:49:37.347826 [debug]: Finished analyzing [  0.00s] model main.stg_invoice [success]
+18:49:37.347835 [info ]:  Succeeded model main.stg_invoice (table) [3 of 3 in 0.00s]
+18:49:37.347847 [debug]: Finished analyzing [  0.00s] model main.stg_invoice_line [success]
+18:49:37.347851 [info ]:  Succeeded model main.stg_invoice_line (table) [2 of 3 in 0.00s]
+18:49:37.348110 [debug]: Finished analyzing [  0.00s] model main.fct_sales [success]
+18:49:37.348118 [info ]: Finished analyzing [  0.00s] (3 nodes, 0 skipped, 0 errors)
+18:49:37.348123 [info ]:  Succeeded model main.fct_sales (table) [1 of 3 in 0.00s]
+18:49:37.349815 [info ]: Started scheduling
+18:49:37.349843 [info ]: Finished scheduling [  0.00s]
+18:49:37.349921 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [27ms]
+Processed: 3 models
+Summary: 3 total | 3 success
+18:49:37.349975 [info ]: Cached model count updated: 3 models (accurate)
+18:50:04.177723 [debug]: Ignoring unsupported LSP notification
+18:50:08.189812 [debug]: Ignoring unsupported LSP notification
+18:50:12.015712 [debug]: Ignoring unsupported LSP notification
+18:50:15.037352 [debug]: Ignoring unsupported LSP notification
+18:51:13.998473 [debug]: Ignoring unsupported LSP notification
+18:51:14.184594 [debug]: Ignoring unsupported LSP notification
+18:51:23.251325 [debug]: Ignoring unsupported LSP notification
+18:51:26.661021 [debug]: Ignoring unsupported LSP notification
+18:51:43.162850 [debug]: Ignoring unsupported LSP notification

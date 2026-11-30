@@ -1,0 +1,7 @@
+# Nome del profilo
+chinook:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb              # il database usato
+      path: chinook.duckdb      # il file che verrà creato nella cartella

@@ -1,0 +1,14 @@
+# Nome del progetto
+name: chinook
+version: '1.0.0'
+
+# Nome del profilo di connessione (deve coincidere con profiles.yml)
+profile: chinook
+
+# Dove si trovano i modelli
+model-paths: ["models"]
+
+# Tutti i modelli diventano tabelle nel database
+models:
+  chinook:
+    +materialized: table
